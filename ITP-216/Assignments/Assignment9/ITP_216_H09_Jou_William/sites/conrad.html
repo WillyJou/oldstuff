@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="en-US">
+<head>
+<meta charset="utf-8"/>
+<meta content="ie=edge" http-equiv="x-ua-compatible"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="max-image-preview:large" name="robots">
+<link href="//cdnjs.cloudflare.com" rel="dns-prefetch"/>
+<link href="//theconrad.org" rel="dns-prefetch"/>
+<link href="//maps.googleapis.com" rel="dns-prefetch"/>
+<link href="//images.ljms.org" rel="dns-prefetch"/>
+<link href="https://theconrad.org/admin/wp-includes/css/dist/block-library/style.min.css?ver=5.9.9" id="wp-block-library-css" media="all" rel="stylesheet" type="text/css"/>
+<style id="global-styles-inline-css" type="text/css">
+body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--duotone--dark-grayscale: url('#wp-duotone-dark-grayscale');--wp--preset--duotone--grayscale: url('#wp-duotone-grayscale');--wp--preset--duotone--purple-yellow: url('#wp-duotone-purple-yellow');--wp--preset--duotone--blue-red: url('#wp-duotone-blue-red');--wp--preset--duotone--midnight: url('#wp-duotone-midnight');--wp--preset--duotone--magenta-yellow: url('#wp-duotone-magenta-yellow');--wp--preset--duotone--purple-green: url('#wp-duotone-purple-green');--wp--preset--duotone--blue-orange: url('#wp-duotone-blue-orange');--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+</style>
+<link href="https://theconrad.org/themes/childtheme/assets/css/main.css?ver=1716925251" id="basetheme-css" media="all" rel="stylesheet" type="text/css"/>
+<script id="basetheme-core-js" src="https://theconrad.org/themes/basetheme/assets/build/js/core.js?ver=1.0.0" type="text/javascript"></script>
+<link href="https://theconrad.org/events/" rel="canonical"/>
+<!-- Title -->
+<title>Events &amp; Tickets | La Jolla Music Society</title>
+<!-- Description -->
+<meta content="La Jolla Music Society (LJMS) welcomes artists representing far-ranging genres from chamber music and jazz, to world music, dance, and beyond, to San Diego." name="description"/>
+<!-- Twitter: Post -->
+<!-- Twitter: Card Size -->
+<meta content="summary" name="twitter:card">
+<!-- Twitter: Site -->
+<meta content="@ljmusicsociety" name="twitter:site">
+<!-- Twitter: Title -->
+<meta content="Events &amp; Tickets | La Jolla Music Society" name="twitter:title">
+<!-- Twitter: Description -->
+<meta content="La Jolla Music Society (LJMS) welcomes artists representing far-ranging genres from chamber music and jazz, to world music, dance, and beyond, to San Diego." name="twitter:description"/>
+<!-- Twitter: Image -->
+<meta content="https://images.ljms.org/uploads/2020/10/bradley_joslin_ljms-conrad_2-scaled.jpg?fit=1024%2C1024" name="twitter:image"/>
+<!-- Twitter: Archive -->
+<!-- Facebook: Post -->
+<!-- Facebook: URL -->
+<meta content="https://theconrad.org/events/" property="og:url"/>
+<!-- Facebook: Site Name -->
+<meta content="La Jolla Music Society" property="og:site_name">
+<!-- Facebook: Title -->
+<meta content="Events &amp; Tickets | La Jolla Music Society" property="og:title"/>
+<!-- Facebook: Description -->
+<meta content="La Jolla Music Society (LJMS) welcomes artists representing far-ranging genres from chamber music and jazz, to world music, dance, and beyond, to San Diego." property="og:description"/>
+<!-- Facebook: Image -->
+<meta content="https://images.ljms.org/uploads/2020/10/bradley_joslin_ljms-conrad_2-scaled.jpg?fit=1024%2C1024" property="og:image"/>
+<!-- Facebook: Archive -->
+<!-- Hide From Search Engines -->
+<!-- Canonical Tag -->
+<link href="https://theconrad.org/themes/childtheme/assets/images/favicon/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="https://theconrad.org/themes/childtheme/assets/images/favicon/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="https://theconrad.org/themes/childtheme/assets/images/favicon/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="https://theconrad.org/themes/childtheme/assets/images/favicon/manifest.json" rel="manifest"/>
+<link color="#ff0000" href="https://theconrad.org/themes/childtheme/assets/images/favicon/safari-pinned-tab.svg" rel="mask-icon"/>
+<link href="https://theconrad.org/themes/childtheme/assets/images/favicon/favicon.ico" rel="shortcut icon"/>
+<meta content="#ffffff" name="msapplication-TileColor"/>
+<meta content="https://theconrad.org/themes/childtheme/assets/images/favicon/browserconfig.xml" name="msapplication-config"/>
+<meta content="#ffffff" name="theme-color"/>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-NMXPQB2');</script>
+<!-- End Google Tag Manager -->
+</meta></meta></meta></meta></meta></head>
+<body class="page-template page-template-views page-template-pages page-template-whats-on page-template-viewspageswhats-on-php page page-id-753 events">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-NMXPQB2" style="display:none;visibility:hidden" width="0"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="c-global-header">
+<div class="c-content-wrap">
+<a class="c-global-header__logo" href="https://theconrad.org"></a>
+<a class="c-btn c-btn--secondary c-btn--skip-link" href="#main-content">Skip to main content</a>
+<button aria-controls="site-navigation" aria-expanded="false" class="c-menu-trigger" href="#" id="c-menu-trigger" type="button">
+<div class="hamburger hamburger--spin">
+<span class="hamburger-box">
+<span class="hamburger-inner"></span>
+</span>
+<div class="c-menu-trigger__label c-menu-trigger__label--open">
+                    Menu
+                </div>
+<div class="c-menu-trigger__label c-menu-trigger__label--close">
+                    Close
+                </div>
+</div>
+</button>
+<nav aria-labelledby="site-navigation-heading" class="c-global-navigation" id="site-navigation">
+<h2 class="u-hidden-visually" id="site-navigation-heading">Main</h2>
+<ul class="c-primary-nav" id="primary-nav">
+<li id="events">
+<a class="c-global-navigation__item current" href="https://theconrad.org/events">Events <span>&amp; Tickets</span></a>
+</li>
+<li id="your-visit">
+<a class="c-global-navigation__item" href="https://theconrad.org/your-visit">Your Visit</a>
+</li>
+<li id="the-conrad">
+<a class="c-global-navigation__item" href="https://theconrad.org/the-conrad">The Conrad</a>
+</li>
+<li id="support">
+<a class="c-global-navigation__item" href="https://theconrad.org/support">Support</a>
+</li>
+<li id="education">
+<a class="c-global-navigation__item" href="https://theconrad.org/education">Learning &amp; Engagement</a>
+</li>
+<li id="summerfest">
+<a class="c-global-navigation__item" href="https://theconrad.org/summerfest">SummerFest</a>
+</li>
+<li id="about">
+<a class="c-global-navigation__item mobile-nav-only" href="https://theconrad.org/about">About</a>
+</li>
+</ul>
+</nav>
+<div class="c-account-links">
+<a class="c-account-links__item" href="https://theconrad.org/event-calendar"><i class="far fa-calendar"></i> <span>Calendar</span></a>
+<a class="c-account-links__item" href="https://transaction.theconrad.org/account/update"><i class="far fa-user"></i> <span>Login</span></a>
+<a class="c-account-links__item" href="https://transaction.theconrad.org/cart/details"><i class="far fa-shopping-cart"></i>
+<span>Cart</span></a>
+<a class="c-account-links__item" href="https://theconrad.org/search"><i class="far fa-search"></i>
+<span>Search</span></a>
+</div>
+</div>
+</header>
+<div class="c-main-content-wrap" id="main-content">
+<main id="main-content">
+<section class="c-pg-masthead u-transparent-bg">
+<div class="c-pg-masthead__content-wrapper">
+<div class="c-pg-masthead__content">
+<h1 class="c-pg-title">Events &amp; Tickets</h1>
+<ul class="c-event-navigation" id="menu-events-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7674" id="menu-item-7674"><a href="https://theconrad.org/the-2024-25-season/">2024–2025 Season</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1151" id="menu-item-1151"><a href="https://theconrad.org/ticketing-subscriptions/">Ticketing &amp; Subscriptions</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2626" id="menu-item-2626"><a href="https://theconrad.org/seat-maps/">Seat Maps</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-7669" id="menu-item-7669"><a href="https://theconrad.org/summerfest-archive/">SummerFest Archive</a></li>
+</ul> </div>
+<ul class="c-event-tabs">
+<li class="c-event-tabs__tab c-event-tabs__tab--active">
+<a href="https://theconrad.org/events/">View by event</a>
+</li>
+<li class="c-event-tabs__tab">
+<a href="https://theconrad.org/event-calendar/">View by day</a>
+</li>
+</ul>
+</div>
+</section>
+<section class="c-container u-transparent-bg c-container--inset">
+<div class="c-content-wrap">
+<div class="c-container__blocks">
+<div class="o-layout">
+</div>
+</div>
+</div>
+</section>
+<section class="c-event-filters">
+<div class="c-content-wrap">
+<div class="c-event-filters__wrapper">
+<a aria-controls="event-filters" aria-expanded="false" class="c-btn c-btn--tertiary c-filter-trigger" id="filter-trigger">
+<span>Show</span> filters <i class="fas fa-plus"></i>
+</a>
+<form action="https://theconrad.org/events" id="event-filters" method="get">
+<div class="c-event-filters__label">
+<h3 class="c-col-title">Filter events</h3>
+</div><div class="c-event-filters__choices">
+<div class="o-layout o-layout--center">
+<div class="o-layout__item u-1/3@desktop">
+<div class="c-event-filter c-event-filter--type">
+<label class="c-event-filter__label" for="type">by genre</label><select class="c-event-filter__control" name="genre">
+<option value="">All Genres</option>
+<option value="americana">Americana</option>
+<option value="chamber-music">Chamber Music</option>
+<option value="classical">Classical</option>
+<option value="contemporary">Contemporary</option>
+<option value="dance">Dance</option>
+<option value="education">Education</option>
+<option value="emerging-artists">Emerging Artists</option>
+<option value="family-friendly">Family-friendly</option>
+<option value="folk">Folk</option>
+<option value="free">Free</option>
+<option value="gala">Gala</option>
+<option value="jazz">Jazz</option>
+<option value="multimedia">Multimedia</option>
+<option value="opera">Opera</option>
+<option value="orchestra">Orchestra</option>
+<option value="orchestral">Orchestral</option>
+<option value="piano">Piano</option>
+<option value="recital">Recital</option>
+<option value="speakers">Speakers</option>
+<option value="special-events">Special Events</option>
+<option value="summerfest">SummerFest</option>
+<option value="the-conrad-presents">The Conrad Presents</option>
+<option value="vocal-recital">Vocal</option>
+<option value="world-music">World Music</option>
+</select>
+</div>
+</div>
+<div class="o-layout__item u-1/3@desktop">
+<div class="c-event-filter c-event-filter--season">
+<label class="c-event-filter__label" for="series">by presenter</label><select class="c-event-filter__control select-css" name="type">
+<option value="">All Events</option>
+<option value="ljms">La Jolla Music Society</option>
+<option value="visiting-presenter">Visiting Presenter</option>
+</select>
+</div>
+</div>
+<div class="o-layout__item u-1/3@desktop">
+<div class="c-event-filter c-event-filter--venue">
+<label class="c-event-filter__label" for="location">by venue</label><select class="c-event-filter__control select-css" name="location">
+<option value="">All venues</option>
+<option value="the-baker-baum-concert-hall">The Baker-Baum Concert Hall</option>
+<option value="the-courtyard">The Wu Tsai QRT.yrd</option>
+<option value="the-jai">The JAI</option>
+<option value="st-james-by-the-sea">St. James by-the-Sea</option>
+<option value="balboa-theatre">Balboa Theatre</option>
+<option value="jacobs-music-center">Jacobs Music Center</option>
+<option value="san-diego-civic-theatre">San Diego Civic Theatre</option>
+<option value="the-atkinson-room">The Atkinson Room</option>
+<option value="the-conrad">The Conrad</option>
+</select>
+</div>
+</div>
+</div>
+</div>
+<div class="c-event-filters__buttons">
+<button type="submit">Apply filters</button>
+<a class="c-cta" href="https://theconrad.org/events">Reset filters</a>
+</div>
+</form>
+</div>
+</div>
+</section>
+<section class="c-container c-container--event-list c-container--inset u-transparent-bg">
+<div class="c-content-wrap">
+<div class="o-grid">
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/takacs-quartet-3/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=1600%2C1280&amp;gravity 1600w, https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=995%2C796&amp;gravity 995w, https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=1995%2C1596&amp;gravity 1995w" src="https://images.ljms.org/uploads/2024/05/WEB_TakacsQuartet_Credit_Amanda_Tipton-scaled.jpg?resize=13%2C10&amp;gravity" title="WEB_TakacsQuartet_Credit_Amanda_Tipton"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                Takács Quartet            </h3>
+<time class="c-event-card__date">
+                Saturday, October 26, 2024 • 7:30 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<div class="c-venue__logo">
+<svg id="icon" viewbox="0 0 800 800" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="clip-path"><path class="cls-1" d="M737.59 315.21a364.34 364.34 0 00-23.16-55l-64 37.67z"></path></clippath><clippath id="clip-path-2"><path class="cls-1" d="M615.96 318.1l-167.31 98.43h193.24l85.77-76.17-111.7-22.26z"></path></clippath><clippath id="clip-path-3"><path class="cls-1" d="M645.26 673.49l92.72-43.88-92.65-43.85-187.14 43.84 187.07 43.89z"></path></clippath><clippath id="clip-path-4"><path class="cls-1" d="M701.31 237.15a364.52 364.52 0 00-35.24-47.83l-28.77 85.49z"></path></clippath><clippath id="clip-path-5"><path class="cls-1" d="M642.78 443.17H449.64L647.28 556.8l95.24-45.07-99.74-68.56z"></path></clippath><clippath id="clip-path-6"><path class="cls-1" d="M755.58 416.53a368.1 368.1 0 00-6.89-59.53l-67.08 59.57z"></path></clippath><clippath id="clip-path-7"><path class="cls-1" d="M412.92 67.45v75.4l58.48-68.38a349.69 349.69 0 00-58.48-7"></path></clippath><clippath id="clip-path-8"><path class="cls-2" d="M412.3 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-9"><path class="cls-1" d="M635.9 158.58a359.4 359.4 0 00-46.9-35.87l-37 65.19z"></path></clippath><clippath id="clip-path-10"><path class="cls-1" d="M435.53 393.52l167.43-98.5 36.91-109.68L532.15 223l-96.62 170.52z"></path></clippath><clippath id="clip-path-11"><path class="cls-1" d="M566.43 109.37a350.94 350.94 0 00-54.07-23.6l17.07 88.91z"></path></clippath><clippath id="clip-path-12"><path class="cls-1" d="M487.76 95.8l-74.84 87.51v197l96.69-170.65L487.76 95.8z"></path></clippath><clippath id="clip-path-13"><path class="cls-1" d="M399.91 615.92l211.07-49.44-211.07-121.36-211.08 121.36 211.08 49.44z"></path></clippath><clippath id="clip-path-14"><path class="cls-1" d="M43.9 650.46v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-15"><path class="cls-2" d="M43.9 649.36h79.54v75.35H43.9z"></path></clippath><clippath id="clip-path-16"><path class="cls-1" d="M399.91 643.25L157.3 700.17 90.03 732h619.76l-67.27-31.83-242.61-56.92z"></path></clippath><clippath id="clip-path-17"><path class="cls-1" d="M43.9 443.17v45.67l66.45-45.67H43.9z"></path></clippath><clippath id="clip-path-18"><path class="cls-2" d="M43.9 440.04h66.98v50.24H43.9z"></path></clippath><clippath id="clip-path-19"><path class="cls-1" d="M51.12 357a369.36 369.36 0 00-6.89 59.57h74z"></path></clippath><clippath id="clip-path-20"><path class="cls-1" d="M755.92 724.48v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-21"><path class="cls-1" d="M85.38 260.17a364.18 364.18 0 00-23.15 55l87.18-17.38z"></path></clippath><clippath id="clip-path-22"><path class="cls-1" d="M755.92 488.84v-45.67h-66.45l66.45 45.67z"></path></clippath><clippath id="clip-path-23"><path class="cls-1" d="M755.92 608.75v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-24"><path class="cls-1" d="M43.9 534.73v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-25"><path class="cls-2" d="M43.9 532.14h79.54v79.54H43.9z"></path></clippath><clippath id="clip-path-26"><path class="cls-1" d="M386.89 67.45a349.94 349.94 0 00-58.48 7l58.48 68.38z"></path></clippath><clippath id="clip-path-27"><path class="cls-2" d="M324.39 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-28"><path class="cls-1" d="M154.56 673.49l187.06-43.89-187.13-43.84-92.65 43.85 92.72 43.88z"></path></clippath><clippath id="clip-path-29"><path class="cls-1" d="M183.85 318.1l-111.7 22.26 85.78 76.17h193.22l-167.3-98.43z"></path></clippath><clippath id="clip-path-30"><path class="cls-1" d="M152.53 556.79l197.64-113.63H157.03l-99.74 68.56 95.24 45.07z"></path></clippath><clippath id="clip-path-31"><path class="cls-1" d="M386.89 183.31L312.06 95.8 290.2 209.66l96.69 170.65v-197z"></path></clippath><clippath id="clip-path-32"><path class="cls-1" d="M364.28 393.52L267.67 223l-107.73-37.66 36.92 109.68 167.42 98.5z"></path></clippath><clippath id="clip-path-33"><path class="cls-1" d="M133.74 189.32a364.52 364.52 0 00-35.24 47.83l64 37.66z"></path></clippath><clippath id="clip-path-34"><path class="cls-1" d="M287.46 85.77a350.13 350.13 0 00-54.08 23.61l37 65.3z"></path></clippath><clippath id="clip-path-35"><path class="cls-1" d="M210.85 122.71a358.71 358.71 0 00-46.93 35.88l83.86 29.31z"></path></clippath><style>.cls-1,.cls-2{fill:none}.cls-1{clip-rule:evenodd}.cls-4{fill:#0b0f28}.cls-10{isolation:isolate}</style></defs><g clip-path="url(#clip-path)"><path class="cls-4" d="M629.48 239.23h129.05v96.91H629.48z"></path></g><g clip-path="url(#clip-path-2)"><path class="cls-4" d="M427.72 297.17h320.87v140.29H427.72z"></path></g><g clip-path="url(#clip-path-3)"><path class="cls-4" d="M437.26 564.83h321.65v129.59H437.26z"></path></g><g clip-path="url(#clip-path-4)"><path class="cls-4" d="M616.37 168.39h105.87v127.36H616.37z"></path></g><g clip-path="url(#clip-path-5)"><path class="cls-4" d="M428.71 422.23h334.75v155.49H428.71z"></path></g><g clip-path="url(#clip-path-6)"><path class="cls-4" d="M660.68 336.03h115.84v101.43H660.68z"></path></g><g clip-path="url(#clip-path-7)"><g clip-path="url(#clip-path-8)"><path class="cls-4" d="M391.99 46.52h100.34v117.26H391.99z"></path></g></g><g clip-path="url(#clip-path-9)"><path class="cls-4" d="M531.1 101.78h125.73v107.05H531.1z"></path></g><g clip-path="url(#clip-path-10)"><path class="cls-4" d="M414.6 164.41h246.21v250.04H414.6z"></path></g><g clip-path="url(#clip-path-11)"><path class="cls-4" d="M491.43 64.84h95.93v130.78h-95.93z"></path></g><g clip-path="url(#clip-path-12)"><path class="cls-4" d="M391.99 74.87h138.55v326.38H391.99z"></path></g><g clip-path="url(#clip-path-13)"><path class="cls-4" d="M167.9 424.19h464.01v212.66H167.9z"></path></g><g clip-path="url(#clip-path-14)"><g clip-path="url(#clip-path-15)"><path class="cls-4" d="M22.97 629.53h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-16)"><path class="cls-4" d="M69.1 622.31h661.62v130.62H69.1z"></path></g><g clip-path="url(#clip-path-17)"><g clip-path="url(#clip-path-18)"><path class="cls-4" d="M22.97 422.23h108.31v87.54H22.97z"></path></g></g><g clip-path="url(#clip-path-19)"><path class="cls-4" d="M23.3 336.03h115.83v101.43H23.3z"></path></g><g clip-path="url(#clip-path-20)"><path class="cls-4" d="M656.78 629.53h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-21)"><path class="cls-4" d="M41.3 239.23h129.05v96.91H41.3z"></path></g><g clip-path="url(#clip-path-22)"><path class="cls-4" d="M668.53 422.23h108.31v87.54H668.53z"></path></g><g clip-path="url(#clip-path-23)"><path class="cls-4" d="M656.78 513.8h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-24)"><g clip-path="url(#clip-path-25)"><path class="cls-4" d="M22.97 513.8h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-26)"><g clip-path="url(#clip-path-27)"><path class="cls-4" d="M307.48 46.52h100.34v117.26H307.48z"></path></g></g><g clip-path="url(#clip-path-28)"><path class="cls-4" d="M40.91 564.83h321.64v129.59H40.91z"></path></g><g clip-path="url(#clip-path-29)"><path class="cls-4" d="M51.22 297.17h320.87v140.29H51.22z"></path></g><g clip-path="url(#clip-path-30)"><path class="cls-4" d="M36.36 422.23H371.1v155.49H36.36z"></path></g><g clip-path="url(#clip-path-31)"><path class="cls-4" d="M269.27 74.87h138.55v326.38H269.27z"></path></g><g clip-path="url(#clip-path-32)"><path class="cls-4" d="M139.01 164.41h246.21v250.04H139.01z"></path></g><g clip-path="url(#clip-path-33)"><path class="cls-4" d="M77.57 168.39h105.88v127.36H77.57z"></path></g><g clip-path="url(#clip-path-34)"><path class="cls-4" d="M212.45 64.84h95.94v130.77h-95.94z"></path></g><g clip-path="url(#clip-path-35)"><path class="cls-4" d="M142.98 101.78h125.73v107.05H142.98z"></path></g></svg> </div>
+<span class="c-venue__title">The Baker-Baum Concert Hall</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/takacs-quartet-3/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/2398/2479">
+<span>Tickets</span>
+</a>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/legacy-of-wayne-shorter/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=1600%2C1280&amp;gravity 1600w, https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=995%2C796&amp;gravity 995w, https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=1995%2C1596&amp;gravity 1995w" src="https://images.ljms.org/uploads/2024/05/Legacy-of-Wayne-Shorter-scaled.jpg?resize=13%2C10&amp;gravity" title="Legacy-of-Wayne-Shorter"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                Danilo Pérez, John Patitucci, and Brian Blade: Legacy of Wayne Shorter with special guest Mark Turner            </h3>
+<time class="c-event-card__date">
+                Sunday, October 27, 2024 • 7 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<div class="c-venue__logo">
+<svg id="icon" viewbox="0 0 800 800" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="clip-path"><path class="cls-1" d="M737.59 315.21a364.34 364.34 0 00-23.16-55l-64 37.67z"></path></clippath><clippath id="clip-path-2"><path class="cls-1" d="M615.96 318.1l-167.31 98.43h193.24l85.77-76.17-111.7-22.26z"></path></clippath><clippath id="clip-path-3"><path class="cls-1" d="M645.26 673.49l92.72-43.88-92.65-43.85-187.14 43.84 187.07 43.89z"></path></clippath><clippath id="clip-path-4"><path class="cls-1" d="M701.31 237.15a364.52 364.52 0 00-35.24-47.83l-28.77 85.49z"></path></clippath><clippath id="clip-path-5"><path class="cls-1" d="M642.78 443.17H449.64L647.28 556.8l95.24-45.07-99.74-68.56z"></path></clippath><clippath id="clip-path-6"><path class="cls-1" d="M755.58 416.53a368.1 368.1 0 00-6.89-59.53l-67.08 59.57z"></path></clippath><clippath id="clip-path-7"><path class="cls-1" d="M412.92 67.45v75.4l58.48-68.38a349.69 349.69 0 00-58.48-7"></path></clippath><clippath id="clip-path-8"><path class="cls-2" d="M412.3 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-9"><path class="cls-1" d="M635.9 158.58a359.4 359.4 0 00-46.9-35.87l-37 65.19z"></path></clippath><clippath id="clip-path-10"><path class="cls-1" d="M435.53 393.52l167.43-98.5 36.91-109.68L532.15 223l-96.62 170.52z"></path></clippath><clippath id="clip-path-11"><path class="cls-1" d="M566.43 109.37a350.94 350.94 0 00-54.07-23.6l17.07 88.91z"></path></clippath><clippath id="clip-path-12"><path class="cls-1" d="M487.76 95.8l-74.84 87.51v197l96.69-170.65L487.76 95.8z"></path></clippath><clippath id="clip-path-13"><path class="cls-1" d="M399.91 615.92l211.07-49.44-211.07-121.36-211.08 121.36 211.08 49.44z"></path></clippath><clippath id="clip-path-14"><path class="cls-1" d="M43.9 650.46v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-15"><path class="cls-2" d="M43.9 649.36h79.54v75.35H43.9z"></path></clippath><clippath id="clip-path-16"><path class="cls-1" d="M399.91 643.25L157.3 700.17 90.03 732h619.76l-67.27-31.83-242.61-56.92z"></path></clippath><clippath id="clip-path-17"><path class="cls-1" d="M43.9 443.17v45.67l66.45-45.67H43.9z"></path></clippath><clippath id="clip-path-18"><path class="cls-2" d="M43.9 440.04h66.98v50.24H43.9z"></path></clippath><clippath id="clip-path-19"><path class="cls-1" d="M51.12 357a369.36 369.36 0 00-6.89 59.57h74z"></path></clippath><clippath id="clip-path-20"><path class="cls-1" d="M755.92 724.48v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-21"><path class="cls-1" d="M85.38 260.17a364.18 364.18 0 00-23.15 55l87.18-17.38z"></path></clippath><clippath id="clip-path-22"><path class="cls-1" d="M755.92 488.84v-45.67h-66.45l66.45 45.67z"></path></clippath><clippath id="clip-path-23"><path class="cls-1" d="M755.92 608.75v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-24"><path class="cls-1" d="M43.9 534.73v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-25"><path class="cls-2" d="M43.9 532.14h79.54v79.54H43.9z"></path></clippath><clippath id="clip-path-26"><path class="cls-1" d="M386.89 67.45a349.94 349.94 0 00-58.48 7l58.48 68.38z"></path></clippath><clippath id="clip-path-27"><path class="cls-2" d="M324.39 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-28"><path class="cls-1" d="M154.56 673.49l187.06-43.89-187.13-43.84-92.65 43.85 92.72 43.88z"></path></clippath><clippath id="clip-path-29"><path class="cls-1" d="M183.85 318.1l-111.7 22.26 85.78 76.17h193.22l-167.3-98.43z"></path></clippath><clippath id="clip-path-30"><path class="cls-1" d="M152.53 556.79l197.64-113.63H157.03l-99.74 68.56 95.24 45.07z"></path></clippath><clippath id="clip-path-31"><path class="cls-1" d="M386.89 183.31L312.06 95.8 290.2 209.66l96.69 170.65v-197z"></path></clippath><clippath id="clip-path-32"><path class="cls-1" d="M364.28 393.52L267.67 223l-107.73-37.66 36.92 109.68 167.42 98.5z"></path></clippath><clippath id="clip-path-33"><path class="cls-1" d="M133.74 189.32a364.52 364.52 0 00-35.24 47.83l64 37.66z"></path></clippath><clippath id="clip-path-34"><path class="cls-1" d="M287.46 85.77a350.13 350.13 0 00-54.08 23.61l37 65.3z"></path></clippath><clippath id="clip-path-35"><path class="cls-1" d="M210.85 122.71a358.71 358.71 0 00-46.93 35.88l83.86 29.31z"></path></clippath><style>.cls-1,.cls-2{fill:none}.cls-1{clip-rule:evenodd}.cls-4{fill:#0b0f28}.cls-10{isolation:isolate}</style></defs><g clip-path="url(#clip-path)"><path class="cls-4" d="M629.48 239.23h129.05v96.91H629.48z"></path></g><g clip-path="url(#clip-path-2)"><path class="cls-4" d="M427.72 297.17h320.87v140.29H427.72z"></path></g><g clip-path="url(#clip-path-3)"><path class="cls-4" d="M437.26 564.83h321.65v129.59H437.26z"></path></g><g clip-path="url(#clip-path-4)"><path class="cls-4" d="M616.37 168.39h105.87v127.36H616.37z"></path></g><g clip-path="url(#clip-path-5)"><path class="cls-4" d="M428.71 422.23h334.75v155.49H428.71z"></path></g><g clip-path="url(#clip-path-6)"><path class="cls-4" d="M660.68 336.03h115.84v101.43H660.68z"></path></g><g clip-path="url(#clip-path-7)"><g clip-path="url(#clip-path-8)"><path class="cls-4" d="M391.99 46.52h100.34v117.26H391.99z"></path></g></g><g clip-path="url(#clip-path-9)"><path class="cls-4" d="M531.1 101.78h125.73v107.05H531.1z"></path></g><g clip-path="url(#clip-path-10)"><path class="cls-4" d="M414.6 164.41h246.21v250.04H414.6z"></path></g><g clip-path="url(#clip-path-11)"><path class="cls-4" d="M491.43 64.84h95.93v130.78h-95.93z"></path></g><g clip-path="url(#clip-path-12)"><path class="cls-4" d="M391.99 74.87h138.55v326.38H391.99z"></path></g><g clip-path="url(#clip-path-13)"><path class="cls-4" d="M167.9 424.19h464.01v212.66H167.9z"></path></g><g clip-path="url(#clip-path-14)"><g clip-path="url(#clip-path-15)"><path class="cls-4" d="M22.97 629.53h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-16)"><path class="cls-4" d="M69.1 622.31h661.62v130.62H69.1z"></path></g><g clip-path="url(#clip-path-17)"><g clip-path="url(#clip-path-18)"><path class="cls-4" d="M22.97 422.23h108.31v87.54H22.97z"></path></g></g><g clip-path="url(#clip-path-19)"><path class="cls-4" d="M23.3 336.03h115.83v101.43H23.3z"></path></g><g clip-path="url(#clip-path-20)"><path class="cls-4" d="M656.78 629.53h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-21)"><path class="cls-4" d="M41.3 239.23h129.05v96.91H41.3z"></path></g><g clip-path="url(#clip-path-22)"><path class="cls-4" d="M668.53 422.23h108.31v87.54H668.53z"></path></g><g clip-path="url(#clip-path-23)"><path class="cls-4" d="M656.78 513.8h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-24)"><g clip-path="url(#clip-path-25)"><path class="cls-4" d="M22.97 513.8h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-26)"><g clip-path="url(#clip-path-27)"><path class="cls-4" d="M307.48 46.52h100.34v117.26H307.48z"></path></g></g><g clip-path="url(#clip-path-28)"><path class="cls-4" d="M40.91 564.83h321.64v129.59H40.91z"></path></g><g clip-path="url(#clip-path-29)"><path class="cls-4" d="M51.22 297.17h320.87v140.29H51.22z"></path></g><g clip-path="url(#clip-path-30)"><path class="cls-4" d="M36.36 422.23H371.1v155.49H36.36z"></path></g><g clip-path="url(#clip-path-31)"><path class="cls-4" d="M269.27 74.87h138.55v326.38H269.27z"></path></g><g clip-path="url(#clip-path-32)"><path class="cls-4" d="M139.01 164.41h246.21v250.04H139.01z"></path></g><g clip-path="url(#clip-path-33)"><path class="cls-4" d="M77.57 168.39h105.88v127.36H77.57z"></path></g><g clip-path="url(#clip-path-34)"><path class="cls-4" d="M212.45 64.84h95.94v130.77h-95.94z"></path></g><g clip-path="url(#clip-path-35)"><path class="cls-4" d="M142.98 101.78h125.73v107.05H142.98z"></path></g></svg> </div>
+<span class="c-venue__title">The Baker-Baum Concert Hall</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/legacy-of-wayne-shorter/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/2399/2480">
+<span>Tickets</span>
+</a>
+</div>
+<div class="c-event-card__limited-details">
+<p class="c-event-card__limited">Selling Fast</p>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/sammy-miller-congregation/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=1600%2C1280&amp;gravity 1600w, https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=995%2C796&amp;gravity 995w, https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=1995%2C1596&amp;gravity 1995w" src="https://images.ljms.org/uploads/2024/05/WEB-LZR_6-piece-SMTC-Press-Photo-by-Eden-Harth-w_-Gtr-scaled.jpg?resize=13%2C10&amp;gravity" title="Sammy Miller and The Congregation"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                Sammy Miller &amp; The Congregation            </h3>
+<time class="c-event-card__date">
+                Saturday, November 2, 2024 • 6 PM &amp; 8:30 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<div class="c-venue__logo">
+<svg viewbox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><path d="M153.6 588.6v120.3h144.6V588.6l-72.3-282.4z" id="a"></path></defs><clippath id="b"><use overflow="visible" xlink:href="#a"></use></clippath><path clip-path="url(#b)" d="M134 286.6h183.7v441.7H134z" fill="#0b0f28"></path><defs><path d="M586.4 89.1H731V234H586.4z" id="c"></path></defs><clippath id="d"><use overflow="visible" xlink:href="#c"></use></clippath><path clip-path="url(#d)" d="M566.9 69.6h183.7v184H566.9z" fill="#0b0f28"></path><defs><path d="M71.2 263.2l68.1 266 68.1-266z" id="e"></path></defs><clippath id="f"><use overflow="visible" xlink:href="#e"></use></clippath><path clip-path="url(#f)" d="M51.7 243.7h175.2v305H51.7z" fill="#0b0f28"></path><defs><path d="M240.1 89.1h144.6V234H240.1z" id="g"></path></defs><clippath id="h"><use overflow="visible" xlink:href="#g"></use></clippath><path clip-path="url(#h)" d="M220.6 69.6h183.7v184H220.6z" fill="#0b0f28"></path><g><defs><path d="M67 89.1h144.6V234H67z" id="i"></path></defs><clippath id="j"><use overflow="visible" xlink:href="#i"></use></clippath><path clip-path="url(#j)" d="M47.5 69.6h183.7v184H47.5z" fill="#0b0f28"></path></g><g><defs><path d="M244.3 263.2l68.1 266 68.1-266z" id="k"></path></defs><clippath id="l"><use overflow="visible" xlink:href="#k"></use></clippath><path clip-path="url(#l)" d="M224.8 243.7H400v305H224.8z" fill="#0b0f28"></path></g><g><defs><path d="M499.8 588.6v120.3h144.6V588.6l-72.3-282.4z" id="m"></path></defs><clippath id="n"><use overflow="visible" xlink:href="#m"></use></clippath><path clip-path="url(#n)" d="M480.3 286.6H664v441.7H480.3z" fill="#0b0f28"></path></g><g><defs><path d="M326.7 588.6v120.3h144.6V588.6L399 306.2z" id="o"></path></defs><clippath id="p"><use overflow="visible" xlink:href="#o"></use></clippath><path clip-path="url(#p)" d="M307.2 286.6h183.7v441.7H307.2z" fill="#0b0f28"></path></g><g><defs><path d="M658.7 529.2l68.1-266H590.6z" id="q"></path></defs><clippath id="r"><use overflow="visible" xlink:href="#q"></use></clippath><path clip-path="url(#r)" d="M571.1 243.7h175.2v305H571.1z" fill="#0b0f28"></path></g><g><defs><path d="M417.5 263.2l68.1 266 68.1-266z" id="s"></path></defs><clippath id="t"><use overflow="visible" xlink:href="#s"></use></clippath><path clip-path="url(#t)" d="M397.9 243.7h175.2v305H397.9z" fill="#0b0f28"></path></g><g><defs><path d="M413.3 89.1h144.6V234H413.3z" id="u"></path></defs><clippath id="v"><use overflow="visible" xlink:href="#u"></use></clippath><path clip-path="url(#v)" d="M393.7 69.6h183.7v184H393.7z" fill="#0b0f28"></path></g></svg> </div>
+<span class="c-venue__title">The JAI</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/sammy-miller-congregation/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/overview/2403">
+<span>Tickets</span>
+</a>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/qrt-yrd-mariachi-juvenil/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="Mariachi Águila with la Jolla Music Society at The Conrad" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=1600%2C1280&amp;gravity 1600w, https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=995%2C796&amp;gravity 995w, https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=1995%2C1596&amp;gravity 1995w" src="https://images.ljms.org/uploads/2024/09/DSCF4071-1-scaled.jpg?resize=13%2C10&amp;gravity" title="DSCF4071 (1)"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                Mariachi Águila            </h3>
+<time class="c-event-card__date">
+                Thursday, November 7, 2024 • 4:30 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<div class="c-venue__logo">
+<svg id="icon" version="1.1" viewbox="0 0 800 800" x="0" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" y="0"><style>.st0{fill:#0b0f28}</style><path class="st0" d="M527.7 695.3h167.1l-167.1-505zM103.2 695.3h167.1v-505zM303.8 102.7h190.3v592.7H303.8zM701 102.7H533.9l167.1 505zM97 102.7v505l167.1-505z"></path></svg> </div>
+<span class="c-venue__title">The Wu Tsai QRT.yrd</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/qrt-yrd-mariachi-juvenil/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/2624/2625">
+<span>FREE: RSVP</span>
+</a>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/helene-grimaud/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=1600%2C1280&amp;gravity 1600w, https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=995%2C796&amp;gravity 995w, https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=1995%2C1596&amp;gravity 1995w" src="https://images.ljms.org/uploads/2024/05/hg_mozartsilvestrov_07-Credit-Mat-Hennek.jpg?resize=13%2C10&amp;gravity" title="hg_mozartsilvestrov_07 Credit Mat Hennek"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                Hélène Grimaud            </h3>
+<time class="c-event-card__date">
+                Friday, November 8, 2024 • 7:30 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<div class="c-venue__logo">
+<svg id="icon" viewbox="0 0 800 800" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="clip-path"><path class="cls-1" d="M737.59 315.21a364.34 364.34 0 00-23.16-55l-64 37.67z"></path></clippath><clippath id="clip-path-2"><path class="cls-1" d="M615.96 318.1l-167.31 98.43h193.24l85.77-76.17-111.7-22.26z"></path></clippath><clippath id="clip-path-3"><path class="cls-1" d="M645.26 673.49l92.72-43.88-92.65-43.85-187.14 43.84 187.07 43.89z"></path></clippath><clippath id="clip-path-4"><path class="cls-1" d="M701.31 237.15a364.52 364.52 0 00-35.24-47.83l-28.77 85.49z"></path></clippath><clippath id="clip-path-5"><path class="cls-1" d="M642.78 443.17H449.64L647.28 556.8l95.24-45.07-99.74-68.56z"></path></clippath><clippath id="clip-path-6"><path class="cls-1" d="M755.58 416.53a368.1 368.1 0 00-6.89-59.53l-67.08 59.57z"></path></clippath><clippath id="clip-path-7"><path class="cls-1" d="M412.92 67.45v75.4l58.48-68.38a349.69 349.69 0 00-58.48-7"></path></clippath><clippath id="clip-path-8"><path class="cls-2" d="M412.3 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-9"><path class="cls-1" d="M635.9 158.58a359.4 359.4 0 00-46.9-35.87l-37 65.19z"></path></clippath><clippath id="clip-path-10"><path class="cls-1" d="M435.53 393.52l167.43-98.5 36.91-109.68L532.15 223l-96.62 170.52z"></path></clippath><clippath id="clip-path-11"><path class="cls-1" d="M566.43 109.37a350.94 350.94 0 00-54.07-23.6l17.07 88.91z"></path></clippath><clippath id="clip-path-12"><path class="cls-1" d="M487.76 95.8l-74.84 87.51v197l96.69-170.65L487.76 95.8z"></path></clippath><clippath id="clip-path-13"><path class="cls-1" d="M399.91 615.92l211.07-49.44-211.07-121.36-211.08 121.36 211.08 49.44z"></path></clippath><clippath id="clip-path-14"><path class="cls-1" d="M43.9 650.46v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-15"><path class="cls-2" d="M43.9 649.36h79.54v75.35H43.9z"></path></clippath><clippath id="clip-path-16"><path class="cls-1" d="M399.91 643.25L157.3 700.17 90.03 732h619.76l-67.27-31.83-242.61-56.92z"></path></clippath><clippath id="clip-path-17"><path class="cls-1" d="M43.9 443.17v45.67l66.45-45.67H43.9z"></path></clippath><clippath id="clip-path-18"><path class="cls-2" d="M43.9 440.04h66.98v50.24H43.9z"></path></clippath><clippath id="clip-path-19"><path class="cls-1" d="M51.12 357a369.36 369.36 0 00-6.89 59.57h74z"></path></clippath><clippath id="clip-path-20"><path class="cls-1" d="M755.92 724.48v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-21"><path class="cls-1" d="M85.38 260.17a364.18 364.18 0 00-23.15 55l87.18-17.38z"></path></clippath><clippath id="clip-path-22"><path class="cls-1" d="M755.92 488.84v-45.67h-66.45l66.45 45.67z"></path></clippath><clippath id="clip-path-23"><path class="cls-1" d="M755.92 608.75v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-24"><path class="cls-1" d="M43.9 534.73v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-25"><path class="cls-2" d="M43.9 532.14h79.54v79.54H43.9z"></path></clippath><clippath id="clip-path-26"><path class="cls-1" d="M386.89 67.45a349.94 349.94 0 00-58.48 7l58.48 68.38z"></path></clippath><clippath id="clip-path-27"><path class="cls-2" d="M324.39 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-28"><path class="cls-1" d="M154.56 673.49l187.06-43.89-187.13-43.84-92.65 43.85 92.72 43.88z"></path></clippath><clippath id="clip-path-29"><path class="cls-1" d="M183.85 318.1l-111.7 22.26 85.78 76.17h193.22l-167.3-98.43z"></path></clippath><clippath id="clip-path-30"><path class="cls-1" d="M152.53 556.79l197.64-113.63H157.03l-99.74 68.56 95.24 45.07z"></path></clippath><clippath id="clip-path-31"><path class="cls-1" d="M386.89 183.31L312.06 95.8 290.2 209.66l96.69 170.65v-197z"></path></clippath><clippath id="clip-path-32"><path class="cls-1" d="M364.28 393.52L267.67 223l-107.73-37.66 36.92 109.68 167.42 98.5z"></path></clippath><clippath id="clip-path-33"><path class="cls-1" d="M133.74 189.32a364.52 364.52 0 00-35.24 47.83l64 37.66z"></path></clippath><clippath id="clip-path-34"><path class="cls-1" d="M287.46 85.77a350.13 350.13 0 00-54.08 23.61l37 65.3z"></path></clippath><clippath id="clip-path-35"><path class="cls-1" d="M210.85 122.71a358.71 358.71 0 00-46.93 35.88l83.86 29.31z"></path></clippath><style>.cls-1,.cls-2{fill:none}.cls-1{clip-rule:evenodd}.cls-4{fill:#0b0f28}.cls-10{isolation:isolate}</style></defs><g clip-path="url(#clip-path)"><path class="cls-4" d="M629.48 239.23h129.05v96.91H629.48z"></path></g><g clip-path="url(#clip-path-2)"><path class="cls-4" d="M427.72 297.17h320.87v140.29H427.72z"></path></g><g clip-path="url(#clip-path-3)"><path class="cls-4" d="M437.26 564.83h321.65v129.59H437.26z"></path></g><g clip-path="url(#clip-path-4)"><path class="cls-4" d="M616.37 168.39h105.87v127.36H616.37z"></path></g><g clip-path="url(#clip-path-5)"><path class="cls-4" d="M428.71 422.23h334.75v155.49H428.71z"></path></g><g clip-path="url(#clip-path-6)"><path class="cls-4" d="M660.68 336.03h115.84v101.43H660.68z"></path></g><g clip-path="url(#clip-path-7)"><g clip-path="url(#clip-path-8)"><path class="cls-4" d="M391.99 46.52h100.34v117.26H391.99z"></path></g></g><g clip-path="url(#clip-path-9)"><path class="cls-4" d="M531.1 101.78h125.73v107.05H531.1z"></path></g><g clip-path="url(#clip-path-10)"><path class="cls-4" d="M414.6 164.41h246.21v250.04H414.6z"></path></g><g clip-path="url(#clip-path-11)"><path class="cls-4" d="M491.43 64.84h95.93v130.78h-95.93z"></path></g><g clip-path="url(#clip-path-12)"><path class="cls-4" d="M391.99 74.87h138.55v326.38H391.99z"></path></g><g clip-path="url(#clip-path-13)"><path class="cls-4" d="M167.9 424.19h464.01v212.66H167.9z"></path></g><g clip-path="url(#clip-path-14)"><g clip-path="url(#clip-path-15)"><path class="cls-4" d="M22.97 629.53h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-16)"><path class="cls-4" d="M69.1 622.31h661.62v130.62H69.1z"></path></g><g clip-path="url(#clip-path-17)"><g clip-path="url(#clip-path-18)"><path class="cls-4" d="M22.97 422.23h108.31v87.54H22.97z"></path></g></g><g clip-path="url(#clip-path-19)"><path class="cls-4" d="M23.3 336.03h115.83v101.43H23.3z"></path></g><g clip-path="url(#clip-path-20)"><path class="cls-4" d="M656.78 629.53h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-21)"><path class="cls-4" d="M41.3 239.23h129.05v96.91H41.3z"></path></g><g clip-path="url(#clip-path-22)"><path class="cls-4" d="M668.53 422.23h108.31v87.54H668.53z"></path></g><g clip-path="url(#clip-path-23)"><path class="cls-4" d="M656.78 513.8h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-24)"><g clip-path="url(#clip-path-25)"><path class="cls-4" d="M22.97 513.8h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-26)"><g clip-path="url(#clip-path-27)"><path class="cls-4" d="M307.48 46.52h100.34v117.26H307.48z"></path></g></g><g clip-path="url(#clip-path-28)"><path class="cls-4" d="M40.91 564.83h321.64v129.59H40.91z"></path></g><g clip-path="url(#clip-path-29)"><path class="cls-4" d="M51.22 297.17h320.87v140.29H51.22z"></path></g><g clip-path="url(#clip-path-30)"><path class="cls-4" d="M36.36 422.23H371.1v155.49H36.36z"></path></g><g clip-path="url(#clip-path-31)"><path class="cls-4" d="M269.27 74.87h138.55v326.38H269.27z"></path></g><g clip-path="url(#clip-path-32)"><path class="cls-4" d="M139.01 164.41h246.21v250.04H139.01z"></path></g><g clip-path="url(#clip-path-33)"><path class="cls-4" d="M77.57 168.39h105.88v127.36H77.57z"></path></g><g clip-path="url(#clip-path-34)"><path class="cls-4" d="M212.45 64.84h95.94v130.77h-95.94z"></path></g><g clip-path="url(#clip-path-35)"><path class="cls-4" d="M142.98 101.78h125.73v107.05H142.98z"></path></g></svg> </div>
+<span class="c-venue__title">The Baker-Baum Concert Hall</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/helene-grimaud/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/2539/2540">
+<span>Sold Out</span>
+</a>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/metropolitan-opera-laffont-competition/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/08/2024-Lafont.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/08/2024-Lafont.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/08/2024-Lafont.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/08/2024-Lafont.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/08/2024-Lafont.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/08/2024-Lafont.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/08/2024-Lafont.jpg?resize=495%2C396&amp;gravity 495w" src="https://images.ljms.org/uploads/2024/08/2024-Lafont.jpg?resize=13%2C10&amp;gravity" title="2024-Lafont"/>
+<div class="c-event-card__season c-event-card__season--desktop">
+                        Visiting Presenter                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                Metropolitan Opera Laffont Competition            </h3>
+<time class="c-event-card__date">
+                Saturday, November 9, 2024 • 10 AM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile">
+                Visiting Presenter            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<div class="c-venue__logo">
+<svg id="icon" viewbox="0 0 800 800" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="clip-path"><path class="cls-1" d="M737.59 315.21a364.34 364.34 0 00-23.16-55l-64 37.67z"></path></clippath><clippath id="clip-path-2"><path class="cls-1" d="M615.96 318.1l-167.31 98.43h193.24l85.77-76.17-111.7-22.26z"></path></clippath><clippath id="clip-path-3"><path class="cls-1" d="M645.26 673.49l92.72-43.88-92.65-43.85-187.14 43.84 187.07 43.89z"></path></clippath><clippath id="clip-path-4"><path class="cls-1" d="M701.31 237.15a364.52 364.52 0 00-35.24-47.83l-28.77 85.49z"></path></clippath><clippath id="clip-path-5"><path class="cls-1" d="M642.78 443.17H449.64L647.28 556.8l95.24-45.07-99.74-68.56z"></path></clippath><clippath id="clip-path-6"><path class="cls-1" d="M755.58 416.53a368.1 368.1 0 00-6.89-59.53l-67.08 59.57z"></path></clippath><clippath id="clip-path-7"><path class="cls-1" d="M412.92 67.45v75.4l58.48-68.38a349.69 349.69 0 00-58.48-7"></path></clippath><clippath id="clip-path-8"><path class="cls-2" d="M412.3 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-9"><path class="cls-1" d="M635.9 158.58a359.4 359.4 0 00-46.9-35.87l-37 65.19z"></path></clippath><clippath id="clip-path-10"><path class="cls-1" d="M435.53 393.52l167.43-98.5 36.91-109.68L532.15 223l-96.62 170.52z"></path></clippath><clippath id="clip-path-11"><path class="cls-1" d="M566.43 109.37a350.94 350.94 0 00-54.07-23.6l17.07 88.91z"></path></clippath><clippath id="clip-path-12"><path class="cls-1" d="M487.76 95.8l-74.84 87.51v197l96.69-170.65L487.76 95.8z"></path></clippath><clippath id="clip-path-13"><path class="cls-1" d="M399.91 615.92l211.07-49.44-211.07-121.36-211.08 121.36 211.08 49.44z"></path></clippath><clippath id="clip-path-14"><path class="cls-1" d="M43.9 650.46v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-15"><path class="cls-2" d="M43.9 649.36h79.54v75.35H43.9z"></path></clippath><clippath id="clip-path-16"><path class="cls-1" d="M399.91 643.25L157.3 700.17 90.03 732h619.76l-67.27-31.83-242.61-56.92z"></path></clippath><clippath id="clip-path-17"><path class="cls-1" d="M43.9 443.17v45.67l66.45-45.67H43.9z"></path></clippath><clippath id="clip-path-18"><path class="cls-2" d="M43.9 440.04h66.98v50.24H43.9z"></path></clippath><clippath id="clip-path-19"><path class="cls-1" d="M51.12 357a369.36 369.36 0 00-6.89 59.57h74z"></path></clippath><clippath id="clip-path-20"><path class="cls-1" d="M755.92 724.48v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-21"><path class="cls-1" d="M85.38 260.17a364.18 364.18 0 00-23.15 55l87.18-17.38z"></path></clippath><clippath id="clip-path-22"><path class="cls-1" d="M755.92 488.84v-45.67h-66.45l66.45 45.67z"></path></clippath><clippath id="clip-path-23"><path class="cls-1" d="M755.92 608.75v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-24"><path class="cls-1" d="M43.9 534.73v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-25"><path class="cls-2" d="M43.9 532.14h79.54v79.54H43.9z"></path></clippath><clippath id="clip-path-26"><path class="cls-1" d="M386.89 67.45a349.94 349.94 0 00-58.48 7l58.48 68.38z"></path></clippath><clippath id="clip-path-27"><path class="cls-2" d="M324.39 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-28"><path class="cls-1" d="M154.56 673.49l187.06-43.89-187.13-43.84-92.65 43.85 92.72 43.88z"></path></clippath><clippath id="clip-path-29"><path class="cls-1" d="M183.85 318.1l-111.7 22.26 85.78 76.17h193.22l-167.3-98.43z"></path></clippath><clippath id="clip-path-30"><path class="cls-1" d="M152.53 556.79l197.64-113.63H157.03l-99.74 68.56 95.24 45.07z"></path></clippath><clippath id="clip-path-31"><path class="cls-1" d="M386.89 183.31L312.06 95.8 290.2 209.66l96.69 170.65v-197z"></path></clippath><clippath id="clip-path-32"><path class="cls-1" d="M364.28 393.52L267.67 223l-107.73-37.66 36.92 109.68 167.42 98.5z"></path></clippath><clippath id="clip-path-33"><path class="cls-1" d="M133.74 189.32a364.52 364.52 0 00-35.24 47.83l64 37.66z"></path></clippath><clippath id="clip-path-34"><path class="cls-1" d="M287.46 85.77a350.13 350.13 0 00-54.08 23.61l37 65.3z"></path></clippath><clippath id="clip-path-35"><path class="cls-1" d="M210.85 122.71a358.71 358.71 0 00-46.93 35.88l83.86 29.31z"></path></clippath><style>.cls-1,.cls-2{fill:none}.cls-1{clip-rule:evenodd}.cls-4{fill:#0b0f28}.cls-10{isolation:isolate}</style></defs><g clip-path="url(#clip-path)"><path class="cls-4" d="M629.48 239.23h129.05v96.91H629.48z"></path></g><g clip-path="url(#clip-path-2)"><path class="cls-4" d="M427.72 297.17h320.87v140.29H427.72z"></path></g><g clip-path="url(#clip-path-3)"><path class="cls-4" d="M437.26 564.83h321.65v129.59H437.26z"></path></g><g clip-path="url(#clip-path-4)"><path class="cls-4" d="M616.37 168.39h105.87v127.36H616.37z"></path></g><g clip-path="url(#clip-path-5)"><path class="cls-4" d="M428.71 422.23h334.75v155.49H428.71z"></path></g><g clip-path="url(#clip-path-6)"><path class="cls-4" d="M660.68 336.03h115.84v101.43H660.68z"></path></g><g clip-path="url(#clip-path-7)"><g clip-path="url(#clip-path-8)"><path class="cls-4" d="M391.99 46.52h100.34v117.26H391.99z"></path></g></g><g clip-path="url(#clip-path-9)"><path class="cls-4" d="M531.1 101.78h125.73v107.05H531.1z"></path></g><g clip-path="url(#clip-path-10)"><path class="cls-4" d="M414.6 164.41h246.21v250.04H414.6z"></path></g><g clip-path="url(#clip-path-11)"><path class="cls-4" d="M491.43 64.84h95.93v130.78h-95.93z"></path></g><g clip-path="url(#clip-path-12)"><path class="cls-4" d="M391.99 74.87h138.55v326.38H391.99z"></path></g><g clip-path="url(#clip-path-13)"><path class="cls-4" d="M167.9 424.19h464.01v212.66H167.9z"></path></g><g clip-path="url(#clip-path-14)"><g clip-path="url(#clip-path-15)"><path class="cls-4" d="M22.97 629.53h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-16)"><path class="cls-4" d="M69.1 622.31h661.62v130.62H69.1z"></path></g><g clip-path="url(#clip-path-17)"><g clip-path="url(#clip-path-18)"><path class="cls-4" d="M22.97 422.23h108.31v87.54H22.97z"></path></g></g><g clip-path="url(#clip-path-19)"><path class="cls-4" d="M23.3 336.03h115.83v101.43H23.3z"></path></g><g clip-path="url(#clip-path-20)"><path class="cls-4" d="M656.78 629.53h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-21)"><path class="cls-4" d="M41.3 239.23h129.05v96.91H41.3z"></path></g><g clip-path="url(#clip-path-22)"><path class="cls-4" d="M668.53 422.23h108.31v87.54H668.53z"></path></g><g clip-path="url(#clip-path-23)"><path class="cls-4" d="M656.78 513.8h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-24)"><g clip-path="url(#clip-path-25)"><path class="cls-4" d="M22.97 513.8h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-26)"><g clip-path="url(#clip-path-27)"><path class="cls-4" d="M307.48 46.52h100.34v117.26H307.48z"></path></g></g><g clip-path="url(#clip-path-28)"><path class="cls-4" d="M40.91 564.83h321.64v129.59H40.91z"></path></g><g clip-path="url(#clip-path-29)"><path class="cls-4" d="M51.22 297.17h320.87v140.29H51.22z"></path></g><g clip-path="url(#clip-path-30)"><path class="cls-4" d="M36.36 422.23H371.1v155.49H36.36z"></path></g><g clip-path="url(#clip-path-31)"><path class="cls-4" d="M269.27 74.87h138.55v326.38H269.27z"></path></g><g clip-path="url(#clip-path-32)"><path class="cls-4" d="M139.01 164.41h246.21v250.04H139.01z"></path></g><g clip-path="url(#clip-path-33)"><path class="cls-4" d="M77.57 168.39h105.88v127.36H77.57z"></path></g><g clip-path="url(#clip-path-34)"><path class="cls-4" d="M212.45 64.84h95.94v130.77h-95.94z"></path></g><g clip-path="url(#clip-path-35)"><path class="cls-4" d="M142.98 101.78h125.73v107.05H142.98z"></path></g></svg> </div>
+<span class="c-venue__title">The Baker-Baum Concert Hall</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/metropolitan-opera-laffont-competition/">
+<span>More Info</span>
+</a>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/trio-bohemo/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/05/Triova-fotka-nabrezi_JPG.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/05/Triova-fotka-nabrezi_JPG.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/05/Triova-fotka-nabrezi_JPG.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/05/Triova-fotka-nabrezi_JPG.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/05/Triova-fotka-nabrezi_JPG.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/05/Triova-fotka-nabrezi_JPG.jpg?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/05/Triova-fotka-nabrezi_JPG.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/05/Triova-fotka-nabrezi_JPG.jpg?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/05/Triova-fotka-nabrezi_JPG.jpg?resize=995%2C796&amp;gravity 995w" src="https://images.ljms.org/uploads/2024/05/Triova-fotka-nabrezi_JPG.jpg?resize=13%2C10&amp;gravity" title="Trio Bohemo"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                Trio Bohémo            </h3>
+<time class="c-event-card__date">
+                Sunday, November 10, 2024 • 3 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<div class="c-venue__logo">
+<svg id="icon" viewbox="0 0 800 800" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="clip-path"><path class="cls-1" d="M737.59 315.21a364.34 364.34 0 00-23.16-55l-64 37.67z"></path></clippath><clippath id="clip-path-2"><path class="cls-1" d="M615.96 318.1l-167.31 98.43h193.24l85.77-76.17-111.7-22.26z"></path></clippath><clippath id="clip-path-3"><path class="cls-1" d="M645.26 673.49l92.72-43.88-92.65-43.85-187.14 43.84 187.07 43.89z"></path></clippath><clippath id="clip-path-4"><path class="cls-1" d="M701.31 237.15a364.52 364.52 0 00-35.24-47.83l-28.77 85.49z"></path></clippath><clippath id="clip-path-5"><path class="cls-1" d="M642.78 443.17H449.64L647.28 556.8l95.24-45.07-99.74-68.56z"></path></clippath><clippath id="clip-path-6"><path class="cls-1" d="M755.58 416.53a368.1 368.1 0 00-6.89-59.53l-67.08 59.57z"></path></clippath><clippath id="clip-path-7"><path class="cls-1" d="M412.92 67.45v75.4l58.48-68.38a349.69 349.69 0 00-58.48-7"></path></clippath><clippath id="clip-path-8"><path class="cls-2" d="M412.3 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-9"><path class="cls-1" d="M635.9 158.58a359.4 359.4 0 00-46.9-35.87l-37 65.19z"></path></clippath><clippath id="clip-path-10"><path class="cls-1" d="M435.53 393.52l167.43-98.5 36.91-109.68L532.15 223l-96.62 170.52z"></path></clippath><clippath id="clip-path-11"><path class="cls-1" d="M566.43 109.37a350.94 350.94 0 00-54.07-23.6l17.07 88.91z"></path></clippath><clippath id="clip-path-12"><path class="cls-1" d="M487.76 95.8l-74.84 87.51v197l96.69-170.65L487.76 95.8z"></path></clippath><clippath id="clip-path-13"><path class="cls-1" d="M399.91 615.92l211.07-49.44-211.07-121.36-211.08 121.36 211.08 49.44z"></path></clippath><clippath id="clip-path-14"><path class="cls-1" d="M43.9 650.46v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-15"><path class="cls-2" d="M43.9 649.36h79.54v75.35H43.9z"></path></clippath><clippath id="clip-path-16"><path class="cls-1" d="M399.91 643.25L157.3 700.17 90.03 732h619.76l-67.27-31.83-242.61-56.92z"></path></clippath><clippath id="clip-path-17"><path class="cls-1" d="M43.9 443.17v45.67l66.45-45.67H43.9z"></path></clippath><clippath id="clip-path-18"><path class="cls-2" d="M43.9 440.04h66.98v50.24H43.9z"></path></clippath><clippath id="clip-path-19"><path class="cls-1" d="M51.12 357a369.36 369.36 0 00-6.89 59.57h74z"></path></clippath><clippath id="clip-path-20"><path class="cls-1" d="M755.92 724.48v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-21"><path class="cls-1" d="M85.38 260.17a364.18 364.18 0 00-23.15 55l87.18-17.38z"></path></clippath><clippath id="clip-path-22"><path class="cls-1" d="M755.92 488.84v-45.67h-66.45l66.45 45.67z"></path></clippath><clippath id="clip-path-23"><path class="cls-1" d="M755.92 608.75v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-24"><path class="cls-1" d="M43.9 534.73v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-25"><path class="cls-2" d="M43.9 532.14h79.54v79.54H43.9z"></path></clippath><clippath id="clip-path-26"><path class="cls-1" d="M386.89 67.45a349.94 349.94 0 00-58.48 7l58.48 68.38z"></path></clippath><clippath id="clip-path-27"><path class="cls-2" d="M324.39 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-28"><path class="cls-1" d="M154.56 673.49l187.06-43.89-187.13-43.84-92.65 43.85 92.72 43.88z"></path></clippath><clippath id="clip-path-29"><path class="cls-1" d="M183.85 318.1l-111.7 22.26 85.78 76.17h193.22l-167.3-98.43z"></path></clippath><clippath id="clip-path-30"><path class="cls-1" d="M152.53 556.79l197.64-113.63H157.03l-99.74 68.56 95.24 45.07z"></path></clippath><clippath id="clip-path-31"><path class="cls-1" d="M386.89 183.31L312.06 95.8 290.2 209.66l96.69 170.65v-197z"></path></clippath><clippath id="clip-path-32"><path class="cls-1" d="M364.28 393.52L267.67 223l-107.73-37.66 36.92 109.68 167.42 98.5z"></path></clippath><clippath id="clip-path-33"><path class="cls-1" d="M133.74 189.32a364.52 364.52 0 00-35.24 47.83l64 37.66z"></path></clippath><clippath id="clip-path-34"><path class="cls-1" d="M287.46 85.77a350.13 350.13 0 00-54.08 23.61l37 65.3z"></path></clippath><clippath id="clip-path-35"><path class="cls-1" d="M210.85 122.71a358.71 358.71 0 00-46.93 35.88l83.86 29.31z"></path></clippath><style>.cls-1,.cls-2{fill:none}.cls-1{clip-rule:evenodd}.cls-4{fill:#0b0f28}.cls-10{isolation:isolate}</style></defs><g clip-path="url(#clip-path)"><path class="cls-4" d="M629.48 239.23h129.05v96.91H629.48z"></path></g><g clip-path="url(#clip-path-2)"><path class="cls-4" d="M427.72 297.17h320.87v140.29H427.72z"></path></g><g clip-path="url(#clip-path-3)"><path class="cls-4" d="M437.26 564.83h321.65v129.59H437.26z"></path></g><g clip-path="url(#clip-path-4)"><path class="cls-4" d="M616.37 168.39h105.87v127.36H616.37z"></path></g><g clip-path="url(#clip-path-5)"><path class="cls-4" d="M428.71 422.23h334.75v155.49H428.71z"></path></g><g clip-path="url(#clip-path-6)"><path class="cls-4" d="M660.68 336.03h115.84v101.43H660.68z"></path></g><g clip-path="url(#clip-path-7)"><g clip-path="url(#clip-path-8)"><path class="cls-4" d="M391.99 46.52h100.34v117.26H391.99z"></path></g></g><g clip-path="url(#clip-path-9)"><path class="cls-4" d="M531.1 101.78h125.73v107.05H531.1z"></path></g><g clip-path="url(#clip-path-10)"><path class="cls-4" d="M414.6 164.41h246.21v250.04H414.6z"></path></g><g clip-path="url(#clip-path-11)"><path class="cls-4" d="M491.43 64.84h95.93v130.78h-95.93z"></path></g><g clip-path="url(#clip-path-12)"><path class="cls-4" d="M391.99 74.87h138.55v326.38H391.99z"></path></g><g clip-path="url(#clip-path-13)"><path class="cls-4" d="M167.9 424.19h464.01v212.66H167.9z"></path></g><g clip-path="url(#clip-path-14)"><g clip-path="url(#clip-path-15)"><path class="cls-4" d="M22.97 629.53h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-16)"><path class="cls-4" d="M69.1 622.31h661.62v130.62H69.1z"></path></g><g clip-path="url(#clip-path-17)"><g clip-path="url(#clip-path-18)"><path class="cls-4" d="M22.97 422.23h108.31v87.54H22.97z"></path></g></g><g clip-path="url(#clip-path-19)"><path class="cls-4" d="M23.3 336.03h115.83v101.43H23.3z"></path></g><g clip-path="url(#clip-path-20)"><path class="cls-4" d="M656.78 629.53h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-21)"><path class="cls-4" d="M41.3 239.23h129.05v96.91H41.3z"></path></g><g clip-path="url(#clip-path-22)"><path class="cls-4" d="M668.53 422.23h108.31v87.54H668.53z"></path></g><g clip-path="url(#clip-path-23)"><path class="cls-4" d="M656.78 513.8h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-24)"><g clip-path="url(#clip-path-25)"><path class="cls-4" d="M22.97 513.8h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-26)"><g clip-path="url(#clip-path-27)"><path class="cls-4" d="M307.48 46.52h100.34v117.26H307.48z"></path></g></g><g clip-path="url(#clip-path-28)"><path class="cls-4" d="M40.91 564.83h321.64v129.59H40.91z"></path></g><g clip-path="url(#clip-path-29)"><path class="cls-4" d="M51.22 297.17h320.87v140.29H51.22z"></path></g><g clip-path="url(#clip-path-30)"><path class="cls-4" d="M36.36 422.23H371.1v155.49H36.36z"></path></g><g clip-path="url(#clip-path-31)"><path class="cls-4" d="M269.27 74.87h138.55v326.38H269.27z"></path></g><g clip-path="url(#clip-path-32)"><path class="cls-4" d="M139.01 164.41h246.21v250.04H139.01z"></path></g><g clip-path="url(#clip-path-33)"><path class="cls-4" d="M77.57 168.39h105.88v127.36H77.57z"></path></g><g clip-path="url(#clip-path-34)"><path class="cls-4" d="M212.45 64.84h95.94v130.77h-95.94z"></path></g><g clip-path="url(#clip-path-35)"><path class="cls-4" d="M142.98 101.78h125.73v107.05H142.98z"></path></g></svg> </div>
+<span class="c-venue__title">The Baker-Baum Concert Hall</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/trio-bohemo/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/2405/2482">
+<span>Tickets</span>
+</a>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/encanto-live-to-film/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="Disney's Encanto Live to Film Sing-Along with La Jolla Music Society at The Balboa Theatre in San Diego" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=1600%2C1280&amp;gravity 1600w, https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=995%2C796&amp;gravity 995w, https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=1995%2C1596&amp;gravity 1995w" src="https://images.ljms.org/uploads/2024/05/WEB-DIC_Encanto_Dos_Oruguitas-scaled.jpg?resize=13%2C10&amp;gravity" title="Encanto"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                Encanto: The Sing-Along Film Concert            </h3>
+<time class="c-event-card__date">
+                Sunday, November 17, 2024 • 3 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<span class="c-venue__title">Balboa Theatre</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/encanto-live-to-film/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/2407/2483">
+<span>Tickets</span>
+</a>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/qrt-yrd-alex-ciavarelli-jazz/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/09/1000006981.png?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/09/1000006981.png?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/09/1000006981.png?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/09/1000006981.png?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/09/1000006981.png?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/09/1000006981.png?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/09/1000006981.png?resize=1600%2C1280&amp;gravity 1600w, https://images.ljms.org/uploads/2024/09/1000006981.png?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/09/1000006981.png?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/09/1000006981.png?resize=995%2C796&amp;gravity 995w, https://images.ljms.org/uploads/2024/09/1000006981.png?resize=1995%2C1596&amp;gravity 1995w" src="https://images.ljms.org/uploads/2024/09/1000006981.png?resize=13%2C10&amp;gravity" title="1000006981"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                Alex Ciavarelli Trio            </h3>
+<time class="c-event-card__date">
+                Friday, November 22, 2024 • 4:30 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<div class="c-venue__logo">
+<svg id="icon" version="1.1" viewbox="0 0 800 800" x="0" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" y="0"><style>.st0{fill:#0b0f28}</style><path class="st0" d="M527.7 695.3h167.1l-167.1-505zM103.2 695.3h167.1v-505zM303.8 102.7h190.3v592.7H303.8zM701 102.7H533.9l167.1 505zM97 102.7v505l167.1-505z"></path></svg> </div>
+<span class="c-venue__title">The Wu Tsai QRT.yrd</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/qrt-yrd-alex-ciavarelli-jazz/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/2626/2627">
+<span>FREE: RSVP</span>
+</a>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/hannigan-chemayou/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="BARBARA HANNIGAN &amp; BERTRAND CHAMAYOU in RECITAL with La Jolla Music Society at The Conrad" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=1600%2C1280&amp;gravity 1600w, https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=995%2C796&amp;gravity 995w, https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=1995%2C1596&amp;gravity 1995w" src="https://images.ljms.org/uploads/2024/05/1-scaled.jpg?resize=13%2C10&amp;gravity" title="BARBARA HANNIGAN &amp; BERTRAND CHAMAYOU in RECITAL with La Jolla Music Society at The Conrad"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                Barbara Hannigan, soprano &amp; Bertrand Chamayou, piano            </h3>
+<time class="c-event-card__date">
+                Thursday, December 5, 2024 • 7:30 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<div class="c-venue__logo">
+<svg id="icon" viewbox="0 0 800 800" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="clip-path"><path class="cls-1" d="M737.59 315.21a364.34 364.34 0 00-23.16-55l-64 37.67z"></path></clippath><clippath id="clip-path-2"><path class="cls-1" d="M615.96 318.1l-167.31 98.43h193.24l85.77-76.17-111.7-22.26z"></path></clippath><clippath id="clip-path-3"><path class="cls-1" d="M645.26 673.49l92.72-43.88-92.65-43.85-187.14 43.84 187.07 43.89z"></path></clippath><clippath id="clip-path-4"><path class="cls-1" d="M701.31 237.15a364.52 364.52 0 00-35.24-47.83l-28.77 85.49z"></path></clippath><clippath id="clip-path-5"><path class="cls-1" d="M642.78 443.17H449.64L647.28 556.8l95.24-45.07-99.74-68.56z"></path></clippath><clippath id="clip-path-6"><path class="cls-1" d="M755.58 416.53a368.1 368.1 0 00-6.89-59.53l-67.08 59.57z"></path></clippath><clippath id="clip-path-7"><path class="cls-1" d="M412.92 67.45v75.4l58.48-68.38a349.69 349.69 0 00-58.48-7"></path></clippath><clippath id="clip-path-8"><path class="cls-2" d="M412.3 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-9"><path class="cls-1" d="M635.9 158.58a359.4 359.4 0 00-46.9-35.87l-37 65.19z"></path></clippath><clippath id="clip-path-10"><path class="cls-1" d="M435.53 393.52l167.43-98.5 36.91-109.68L532.15 223l-96.62 170.52z"></path></clippath><clippath id="clip-path-11"><path class="cls-1" d="M566.43 109.37a350.94 350.94 0 00-54.07-23.6l17.07 88.91z"></path></clippath><clippath id="clip-path-12"><path class="cls-1" d="M487.76 95.8l-74.84 87.51v197l96.69-170.65L487.76 95.8z"></path></clippath><clippath id="clip-path-13"><path class="cls-1" d="M399.91 615.92l211.07-49.44-211.07-121.36-211.08 121.36 211.08 49.44z"></path></clippath><clippath id="clip-path-14"><path class="cls-1" d="M43.9 650.46v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-15"><path class="cls-2" d="M43.9 649.36h79.54v75.35H43.9z"></path></clippath><clippath id="clip-path-16"><path class="cls-1" d="M399.91 643.25L157.3 700.17 90.03 732h619.76l-67.27-31.83-242.61-56.92z"></path></clippath><clippath id="clip-path-17"><path class="cls-1" d="M43.9 443.17v45.67l66.45-45.67H43.9z"></path></clippath><clippath id="clip-path-18"><path class="cls-2" d="M43.9 440.04h66.98v50.24H43.9z"></path></clippath><clippath id="clip-path-19"><path class="cls-1" d="M51.12 357a369.36 369.36 0 00-6.89 59.57h74z"></path></clippath><clippath id="clip-path-20"><path class="cls-1" d="M755.92 724.48v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-21"><path class="cls-1" d="M85.38 260.17a364.18 364.18 0 00-23.15 55l87.18-17.38z"></path></clippath><clippath id="clip-path-22"><path class="cls-1" d="M755.92 488.84v-45.67h-66.45l66.45 45.67z"></path></clippath><clippath id="clip-path-23"><path class="cls-1" d="M755.92 608.75v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-24"><path class="cls-1" d="M43.9 534.73v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-25"><path class="cls-2" d="M43.9 532.14h79.54v79.54H43.9z"></path></clippath><clippath id="clip-path-26"><path class="cls-1" d="M386.89 67.45a349.94 349.94 0 00-58.48 7l58.48 68.38z"></path></clippath><clippath id="clip-path-27"><path class="cls-2" d="M324.39 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-28"><path class="cls-1" d="M154.56 673.49l187.06-43.89-187.13-43.84-92.65 43.85 92.72 43.88z"></path></clippath><clippath id="clip-path-29"><path class="cls-1" d="M183.85 318.1l-111.7 22.26 85.78 76.17h193.22l-167.3-98.43z"></path></clippath><clippath id="clip-path-30"><path class="cls-1" d="M152.53 556.79l197.64-113.63H157.03l-99.74 68.56 95.24 45.07z"></path></clippath><clippath id="clip-path-31"><path class="cls-1" d="M386.89 183.31L312.06 95.8 290.2 209.66l96.69 170.65v-197z"></path></clippath><clippath id="clip-path-32"><path class="cls-1" d="M364.28 393.52L267.67 223l-107.73-37.66 36.92 109.68 167.42 98.5z"></path></clippath><clippath id="clip-path-33"><path class="cls-1" d="M133.74 189.32a364.52 364.52 0 00-35.24 47.83l64 37.66z"></path></clippath><clippath id="clip-path-34"><path class="cls-1" d="M287.46 85.77a350.13 350.13 0 00-54.08 23.61l37 65.3z"></path></clippath><clippath id="clip-path-35"><path class="cls-1" d="M210.85 122.71a358.71 358.71 0 00-46.93 35.88l83.86 29.31z"></path></clippath><style>.cls-1,.cls-2{fill:none}.cls-1{clip-rule:evenodd}.cls-4{fill:#0b0f28}.cls-10{isolation:isolate}</style></defs><g clip-path="url(#clip-path)"><path class="cls-4" d="M629.48 239.23h129.05v96.91H629.48z"></path></g><g clip-path="url(#clip-path-2)"><path class="cls-4" d="M427.72 297.17h320.87v140.29H427.72z"></path></g><g clip-path="url(#clip-path-3)"><path class="cls-4" d="M437.26 564.83h321.65v129.59H437.26z"></path></g><g clip-path="url(#clip-path-4)"><path class="cls-4" d="M616.37 168.39h105.87v127.36H616.37z"></path></g><g clip-path="url(#clip-path-5)"><path class="cls-4" d="M428.71 422.23h334.75v155.49H428.71z"></path></g><g clip-path="url(#clip-path-6)"><path class="cls-4" d="M660.68 336.03h115.84v101.43H660.68z"></path></g><g clip-path="url(#clip-path-7)"><g clip-path="url(#clip-path-8)"><path class="cls-4" d="M391.99 46.52h100.34v117.26H391.99z"></path></g></g><g clip-path="url(#clip-path-9)"><path class="cls-4" d="M531.1 101.78h125.73v107.05H531.1z"></path></g><g clip-path="url(#clip-path-10)"><path class="cls-4" d="M414.6 164.41h246.21v250.04H414.6z"></path></g><g clip-path="url(#clip-path-11)"><path class="cls-4" d="M491.43 64.84h95.93v130.78h-95.93z"></path></g><g clip-path="url(#clip-path-12)"><path class="cls-4" d="M391.99 74.87h138.55v326.38H391.99z"></path></g><g clip-path="url(#clip-path-13)"><path class="cls-4" d="M167.9 424.19h464.01v212.66H167.9z"></path></g><g clip-path="url(#clip-path-14)"><g clip-path="url(#clip-path-15)"><path class="cls-4" d="M22.97 629.53h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-16)"><path class="cls-4" d="M69.1 622.31h661.62v130.62H69.1z"></path></g><g clip-path="url(#clip-path-17)"><g clip-path="url(#clip-path-18)"><path class="cls-4" d="M22.97 422.23h108.31v87.54H22.97z"></path></g></g><g clip-path="url(#clip-path-19)"><path class="cls-4" d="M23.3 336.03h115.83v101.43H23.3z"></path></g><g clip-path="url(#clip-path-20)"><path class="cls-4" d="M656.78 629.53h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-21)"><path class="cls-4" d="M41.3 239.23h129.05v96.91H41.3z"></path></g><g clip-path="url(#clip-path-22)"><path class="cls-4" d="M668.53 422.23h108.31v87.54H668.53z"></path></g><g clip-path="url(#clip-path-23)"><path class="cls-4" d="M656.78 513.8h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-24)"><g clip-path="url(#clip-path-25)"><path class="cls-4" d="M22.97 513.8h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-26)"><g clip-path="url(#clip-path-27)"><path class="cls-4" d="M307.48 46.52h100.34v117.26H307.48z"></path></g></g><g clip-path="url(#clip-path-28)"><path class="cls-4" d="M40.91 564.83h321.64v129.59H40.91z"></path></g><g clip-path="url(#clip-path-29)"><path class="cls-4" d="M51.22 297.17h320.87v140.29H51.22z"></path></g><g clip-path="url(#clip-path-30)"><path class="cls-4" d="M36.36 422.23H371.1v155.49H36.36z"></path></g><g clip-path="url(#clip-path-31)"><path class="cls-4" d="M269.27 74.87h138.55v326.38H269.27z"></path></g><g clip-path="url(#clip-path-32)"><path class="cls-4" d="M139.01 164.41h246.21v250.04H139.01z"></path></g><g clip-path="url(#clip-path-33)"><path class="cls-4" d="M77.57 168.39h105.88v127.36H77.57z"></path></g><g clip-path="url(#clip-path-34)"><path class="cls-4" d="M212.45 64.84h95.94v130.77h-95.94z"></path></g><g clip-path="url(#clip-path-35)"><path class="cls-4" d="M142.98 101.78h125.73v107.05H142.98z"></path></g></svg> </div>
+<span class="c-venue__title">The Baker-Baum Concert Hall</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/hannigan-chemayou/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/2410/2484">
+<span>Tickets</span>
+</a>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/didonato-kings/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=1600%2C1280&amp;gravity 1600w, https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=995%2C796&amp;gravity 995w, https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=1995%2C1596&amp;gravity 1995w" src="https://images.ljms.org/uploads/2024/05/kings-rejoyce-1.jpg?resize=13%2C10&amp;gravity" title="kings rejoyce"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                KINGS ReJOYCE!            </h3>
+<time class="c-event-card__date">
+                Saturday, December 7, 2024 • 7:30 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+<div class="c-venue__logo">
+<svg id="icon" viewbox="0 0 800 800" xmlns="http://www.w3.org/2000/svg"><defs><clippath id="clip-path"><path class="cls-1" d="M737.59 315.21a364.34 364.34 0 00-23.16-55l-64 37.67z"></path></clippath><clippath id="clip-path-2"><path class="cls-1" d="M615.96 318.1l-167.31 98.43h193.24l85.77-76.17-111.7-22.26z"></path></clippath><clippath id="clip-path-3"><path class="cls-1" d="M645.26 673.49l92.72-43.88-92.65-43.85-187.14 43.84 187.07 43.89z"></path></clippath><clippath id="clip-path-4"><path class="cls-1" d="M701.31 237.15a364.52 364.52 0 00-35.24-47.83l-28.77 85.49z"></path></clippath><clippath id="clip-path-5"><path class="cls-1" d="M642.78 443.17H449.64L647.28 556.8l95.24-45.07-99.74-68.56z"></path></clippath><clippath id="clip-path-6"><path class="cls-1" d="M755.58 416.53a368.1 368.1 0 00-6.89-59.53l-67.08 59.57z"></path></clippath><clippath id="clip-path-7"><path class="cls-1" d="M412.92 67.45v75.4l58.48-68.38a349.69 349.69 0 00-58.48-7"></path></clippath><clippath id="clip-path-8"><path class="cls-2" d="M412.3 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-9"><path class="cls-1" d="M635.9 158.58a359.4 359.4 0 00-46.9-35.87l-37 65.19z"></path></clippath><clippath id="clip-path-10"><path class="cls-1" d="M435.53 393.52l167.43-98.5 36.91-109.68L532.15 223l-96.62 170.52z"></path></clippath><clippath id="clip-path-11"><path class="cls-1" d="M566.43 109.37a350.94 350.94 0 00-54.07-23.6l17.07 88.91z"></path></clippath><clippath id="clip-path-12"><path class="cls-1" d="M487.76 95.8l-74.84 87.51v197l96.69-170.65L487.76 95.8z"></path></clippath><clippath id="clip-path-13"><path class="cls-1" d="M399.91 615.92l211.07-49.44-211.07-121.36-211.08 121.36 211.08 49.44z"></path></clippath><clippath id="clip-path-14"><path class="cls-1" d="M43.9 650.46v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-15"><path class="cls-2" d="M43.9 649.36h79.54v75.35H43.9z"></path></clippath><clippath id="clip-path-16"><path class="cls-1" d="M399.91 643.25L157.3 700.17 90.03 732h619.76l-67.27-31.83-242.61-56.92z"></path></clippath><clippath id="clip-path-17"><path class="cls-1" d="M43.9 443.17v45.67l66.45-45.67H43.9z"></path></clippath><clippath id="clip-path-18"><path class="cls-2" d="M43.9 440.04h66.98v50.24H43.9z"></path></clippath><clippath id="clip-path-19"><path class="cls-1" d="M51.12 357a369.36 369.36 0 00-6.89 59.57h74z"></path></clippath><clippath id="clip-path-20"><path class="cls-1" d="M755.92 724.48v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-21"><path class="cls-1" d="M85.38 260.17a364.18 364.18 0 00-23.15 55l87.18-17.38z"></path></clippath><clippath id="clip-path-22"><path class="cls-1" d="M755.92 488.84v-45.67h-66.45l66.45 45.67z"></path></clippath><clippath id="clip-path-23"><path class="cls-1" d="M755.92 608.75v-74.02l-78.21 37.01 78.21 37.01z"></path></clippath><clippath id="clip-path-24"><path class="cls-1" d="M43.9 534.73v74.02l78.21-37.01-78.21-37.01z"></path></clippath><clippath id="clip-path-25"><path class="cls-2" d="M43.9 532.14h79.54v79.54H43.9z"></path></clippath><clippath id="clip-path-26"><path class="cls-1" d="M386.89 67.45a349.94 349.94 0 00-58.48 7l58.48 68.38z"></path></clippath><clippath id="clip-path-27"><path class="cls-2" d="M324.39 67.45h62.8v79.54h-62.8z"></path></clippath><clippath id="clip-path-28"><path class="cls-1" d="M154.56 673.49l187.06-43.89-187.13-43.84-92.65 43.85 92.72 43.88z"></path></clippath><clippath id="clip-path-29"><path class="cls-1" d="M183.85 318.1l-111.7 22.26 85.78 76.17h193.22l-167.3-98.43z"></path></clippath><clippath id="clip-path-30"><path class="cls-1" d="M152.53 556.79l197.64-113.63H157.03l-99.74 68.56 95.24 45.07z"></path></clippath><clippath id="clip-path-31"><path class="cls-1" d="M386.89 183.31L312.06 95.8 290.2 209.66l96.69 170.65v-197z"></path></clippath><clippath id="clip-path-32"><path class="cls-1" d="M364.28 393.52L267.67 223l-107.73-37.66 36.92 109.68 167.42 98.5z"></path></clippath><clippath id="clip-path-33"><path class="cls-1" d="M133.74 189.32a364.52 364.52 0 00-35.24 47.83l64 37.66z"></path></clippath><clippath id="clip-path-34"><path class="cls-1" d="M287.46 85.77a350.13 350.13 0 00-54.08 23.61l37 65.3z"></path></clippath><clippath id="clip-path-35"><path class="cls-1" d="M210.85 122.71a358.71 358.71 0 00-46.93 35.88l83.86 29.31z"></path></clippath><style>.cls-1,.cls-2{fill:none}.cls-1{clip-rule:evenodd}.cls-4{fill:#0b0f28}.cls-10{isolation:isolate}</style></defs><g clip-path="url(#clip-path)"><path class="cls-4" d="M629.48 239.23h129.05v96.91H629.48z"></path></g><g clip-path="url(#clip-path-2)"><path class="cls-4" d="M427.72 297.17h320.87v140.29H427.72z"></path></g><g clip-path="url(#clip-path-3)"><path class="cls-4" d="M437.26 564.83h321.65v129.59H437.26z"></path></g><g clip-path="url(#clip-path-4)"><path class="cls-4" d="M616.37 168.39h105.87v127.36H616.37z"></path></g><g clip-path="url(#clip-path-5)"><path class="cls-4" d="M428.71 422.23h334.75v155.49H428.71z"></path></g><g clip-path="url(#clip-path-6)"><path class="cls-4" d="M660.68 336.03h115.84v101.43H660.68z"></path></g><g clip-path="url(#clip-path-7)"><g clip-path="url(#clip-path-8)"><path class="cls-4" d="M391.99 46.52h100.34v117.26H391.99z"></path></g></g><g clip-path="url(#clip-path-9)"><path class="cls-4" d="M531.1 101.78h125.73v107.05H531.1z"></path></g><g clip-path="url(#clip-path-10)"><path class="cls-4" d="M414.6 164.41h246.21v250.04H414.6z"></path></g><g clip-path="url(#clip-path-11)"><path class="cls-4" d="M491.43 64.84h95.93v130.78h-95.93z"></path></g><g clip-path="url(#clip-path-12)"><path class="cls-4" d="M391.99 74.87h138.55v326.38H391.99z"></path></g><g clip-path="url(#clip-path-13)"><path class="cls-4" d="M167.9 424.19h464.01v212.66H167.9z"></path></g><g clip-path="url(#clip-path-14)"><g clip-path="url(#clip-path-15)"><path class="cls-4" d="M22.97 629.53h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-16)"><path class="cls-4" d="M69.1 622.31h661.62v130.62H69.1z"></path></g><g clip-path="url(#clip-path-17)"><g clip-path="url(#clip-path-18)"><path class="cls-4" d="M22.97 422.23h108.31v87.54H22.97z"></path></g></g><g clip-path="url(#clip-path-19)"><path class="cls-4" d="M23.3 336.03h115.83v101.43H23.3z"></path></g><g clip-path="url(#clip-path-20)"><path class="cls-4" d="M656.78 629.53h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-21)"><path class="cls-4" d="M41.3 239.23h129.05v96.91H41.3z"></path></g><g clip-path="url(#clip-path-22)"><path class="cls-4" d="M668.53 422.23h108.31v87.54H668.53z"></path></g><g clip-path="url(#clip-path-23)"><path class="cls-4" d="M656.78 513.8h120.07v115.88H656.78z"></path></g><g clip-path="url(#clip-path-24)"><g clip-path="url(#clip-path-25)"><path class="cls-4" d="M22.97 513.8h120.07v115.88H22.97z"></path></g></g><g clip-path="url(#clip-path-26)"><g clip-path="url(#clip-path-27)"><path class="cls-4" d="M307.48 46.52h100.34v117.26H307.48z"></path></g></g><g clip-path="url(#clip-path-28)"><path class="cls-4" d="M40.91 564.83h321.64v129.59H40.91z"></path></g><g clip-path="url(#clip-path-29)"><path class="cls-4" d="M51.22 297.17h320.87v140.29H51.22z"></path></g><g clip-path="url(#clip-path-30)"><path class="cls-4" d="M36.36 422.23H371.1v155.49H36.36z"></path></g><g clip-path="url(#clip-path-31)"><path class="cls-4" d="M269.27 74.87h138.55v326.38H269.27z"></path></g><g clip-path="url(#clip-path-32)"><path class="cls-4" d="M139.01 164.41h246.21v250.04H139.01z"></path></g><g clip-path="url(#clip-path-33)"><path class="cls-4" d="M77.57 168.39h105.88v127.36H77.57z"></path></g><g clip-path="url(#clip-path-34)"><path class="cls-4" d="M212.45 64.84h95.94v130.77h-95.94z"></path></g><g clip-path="url(#clip-path-35)"><path class="cls-4" d="M142.98 101.78h125.73v107.05H142.98z"></path></g></svg> </div>
+<span class="c-venue__title">The Baker-Baum Concert Hall</span>
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/didonato-kings/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/2412/2485">
+<span>Tickets</span>
+</a>
+</div>
+</div>
+</div>
+<div class="o-grid__cell u-1/2@tablet u-1/3@desktop u-1/4@wide">
+<div class="c-event-card">
+<a class="c-event-card__link" href="https://theconrad.org/events/2024-holiday-open-house/"></a>
+<div class="c-event-card__top">
+<figure class="c-event-card__image">
+<img alt="" class="lazyload" data-sizes="auto" data-srcset="https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=13%2C10&amp;gravity 13w, https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=63%2C50&amp;gravity 63w, https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=125%2C100&amp;gravity 125w, https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=250%2C200&amp;gravity 250w, https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=500%2C400&amp;gravity 500w, https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=1000%2C800&amp;gravity 1000w, https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=1600%2C1280&amp;gravity 1600w, https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=50%2C40&amp;gravity 50w, https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=495%2C396&amp;gravity 495w, https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=995%2C796&amp;gravity 995w, https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=1995%2C1596&amp;gravity 1995w" src="https://images.ljms.org/uploads/2024/09/155-LJMS-Gay-Mens-Chorus-@-Conrad-2023-156-scaled.jpg?resize=13%2C10&amp;gravity" title="155-LJMS Gay Men's Chorus @ Conrad 2023-156"/>
+<div class="c-event-card__season c-event-card__season--desktop c-event-card__season--teal">
+                        La Jolla Music Society                    </div>
+</figure><div class="c-event-card__titles">
+<h3 class="c-col-title c-event-card__title">
+                2024 Holiday Open House            </h3>
+<time class="c-event-card__date">
+                Thursday, December 12, 2024 • 4 PM            </time>
+</div>
+<span class="c-event-card__promoter c-event-card__promoter--mobile c-event-card__season--teal">
+                La Jolla Music Society            </span>
+</div>
+<div class="c-event-card__venue">
+<div class="c-venue">
+</div>
+</div>
+<div class="c-event-card__buttons">
+<a class="c-btn c-btn--secondary" href="https://theconrad.org/events/2024-holiday-open-house/">
+<span>More Info</span>
+</a>
+<a class="c-btn c-btn--primary c-btn--book" href="https://transaction.theconrad.org/2629/2630">
+<span>FREE: RSVP</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="c-pagination">
+<span aria-current="page" class="page-numbers current">1</span>
+<a class="page-numbers" href="https://theconrad.org/events/page/2/">2</a>
+<a class="page-numbers" href="https://theconrad.org/events/page/3/">3</a>
+<a class="page-numbers" href="https://theconrad.org/events/page/4/">4</a>
+<a class="page-numbers" href="https://theconrad.org/events/page/5/">5</a>
+<a class="page-numbers" href="https://theconrad.org/events/page/6/">6</a>
+<a class="next page-numbers" href="https://theconrad.org/events/page/2/">Next</a></div>
+</main>
+<footer class="c-global-footer c-footer max-width" id="site-footer">
+<div class="c-footer__container c-footer__container--image">
+<div class="c-content-wrap">
+<div class="c-footer__content">
+<a class="c-footer__logo" href="https://theconrad.org">
+<img alt="La Jolla Music Society Homepage" src="https://theconrad.org/themes/childtheme/assets/images/la-jolla-horizontal-text.svg"/>
+</a>
+</div>
+</div>
+</div>
+<div class="c-footer__container c-footer__container--upper">
+<div class="c-content-wrap">
+<div class="c-footer__content">
+<div class="c-footer__contact">
+<p><a aria-label="8 5 8. 4 5 9. 3 7 2 8." class="c-footer__phone" href="tel:858.459.3728">858.459.3728</a></p>
+<p>Box Office Hours:<br/>
+10 AM – 6 PM Monday – Friday</p>
+<p>Will Call opens 2 hours prior to performances</p>
+</div>
+<ul class="menu" id="menu-footer-menu"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1174" id="menu-item-1174"><a href="https://theconrad.org/events/">Events &amp; Tickets</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5000" id="menu-item-5000"><a href="https://theconrad.org/about/">About</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1173" id="menu-item-1173"><a href="https://transaction.theconrad.org/donate/i/donate">Donate Now</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5001" id="menu-item-5001"><a href="https://theconrad.org/about/work-with-us/">Work With Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-6729" id="menu-item-6729"><a href="https://theconrad.org/digital-newsroom/">Digital Newsroom</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2938" id="menu-item-2938"><a href="https://theconrad.org/about/contact-us/">Contact Us</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5002" id="menu-item-5002"><a href="https://theconrad.org/about/history/">LJMS History</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5003" id="menu-item-5003"><a href="https://theconrad.org/about/board-of-directors/">Board of Directors</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2682" id="menu-item-2682"><a href="https://theconrad.org/newsletter-signup/">Newsletter Signup</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-5004" id="menu-item-5004"><a href="https://theconrad.org/about/staff/">Staff</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1120" id="menu-item-1120"><a href="https://theconrad.org/privacy-policy/">Privacy Policy</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1121" id="menu-item-1121"><a href="https://theconrad.org/terms-of-service/">Terms of Service</a></li>
+</ul> <div class="c-footer__right">
+<div class="c-footer__social">
+<span>Stay Connected With Us</span><span class="c-footer__social-dash">—</span>
+<ul class="c-footer__social-icons">
+<li><a href="https://www.facebook.com/LaJollaMusicSociety" target="_blank"><i class="fab fa-facebook-f"></i><span class="u-hidden-visually">Facebook</span></a></li>
+<li><a href="https://twitter.com/ljmusicsociety" target="_blank"><i class="fab fa-twitter"></i><span class="u-hidden-visually">Twitter</span></a></li>
+<li><a href="https://www.instagram.com/ljmusicsociety/" target="_blank"><i class="fab fa-instagram"></i><span class="u-hidden-visually">Instagram</span></a></li>
+</ul>
+</div>
+<div class="c-footer__address">
+<address>The Conrad Prebys Performing Arts Center<br/>
+                        7600 Fay Avenue<br/>
+                        La Jolla, California 92037</address>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="c-footer__container c-footer__container--lower">
+<div class="c-content-wrap">
+<div class="c-footer__content">
+<span class="c-footer__copyright">© 2024 La Jolla Music Society. La Jolla Music Society is a tax-exempt 501(c)3 organization. Tax ID: 23-7148171</span>
+<span class="c-footer__credit">site by <a class="o-link" href="https://substrakt.com/">Substrakt</a></span>
+</div>
+</div>
+</div>
+</footer>
+</div> <!-- Close main content wrap -->
+<script id="jquery-js" src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js?ver=3.3.1" type="text/javascript"></script>
+<script id="jquery-js-after" type="text/javascript">
+window.jQuery || document.write('<script src="https://theconrad.org/themes/childtheme/static/js/jquery-3.3.1.min.js">\x3C/script>')
+</script>
+<script id="basetheme-js" src="https://theconrad.org/themes/childtheme/assets/js/all.js?ver=1716925251" type="text/javascript"></script>
+<script id="construkt-google-map-api-js" src="https://maps.googleapis.com/maps/api/js?key=AIzaSyB5kXaGIsYW-L9XlT7xJjqRpOyuqQQuwMQ&amp;ver=2.0.0" type="text/javascript"></script>
+<script id="construkt-google-map-js" src="https://theconrad.org/plugins/construkt-map/assets/map.js?ver=1.0.1" type="text/javascript"></script>
+</body>
+</html>
+<!--
+Performance optimized by Redis Object Cache. Learn more: https://wprediscache.com
+
+Retrieved 67348 objects (720 KB) from Redis using Predis (v2.2.2).
+-->
+

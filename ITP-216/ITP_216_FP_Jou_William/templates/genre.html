@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ genre }}</title>
+</head>
+<body>
+    <h1>Historical Popularity of {{ genre.capitalize() }} Music</h1>
+    <img src="{{ url_for('plot_image') }}" alt="Average Popularity Graph">
+
+    <form action="/prediction" method="POST">
+        <p>Enter the following audio characteristics of a song:</p>
+
+        <label for="tempo">Tempo (BPM):</label>
+        <input type="text" name="tempo" id="tempo" placeholder="Beats per minute" required><br>
+
+        <label for="key">Key (Standard Pitch Class Notation)</label>
+        <input type="text" name="key" id="key" placeholder="0,1,2, etc.)" required><br>
+
+        <label for="loudness">Loudness (-60 - 0 dB):</label>
+        <input type="text" name="loudness" id="loudness" placeholder="Loudness in decibels" required><br>
+
+        <label for="danceability">Danceability (0.0 - 1.0)</label>
+        <input type="text" name="danceability" id="danceability" placeholder="Danceability score (0 to 1)" required><br>
+
+        <label for="energy">Energy (0.0 - 1.0):</label>
+        <input type="text" name="energy" id="energy" placeholder="Energy level (0 to 1)" required><br>
+
+        <label for="speechiness">Speechiness (0.0 - 1.0:</label>
+        <input type="text" name="speechiness" id="speechiness" placeholder="Speechiness score (0 to 1)" required><br>
+
+        <label for="instrumentalness">Instrumentalness (0.0 - 1.0):</label>
+        <input type="text" name="instrumentalness" id="instrumentalness" placeholder="Instrumentalness score (0 to 1)"  required><br>
+
+        <label for="valence">Valence (0.0 - 1.0):</label>
+        <input type="text" name="valence" id="valence" placeholder="Valence score (0 to 1)" required><br>
+
+        <label for="duration_ms">Duration (ms):</label>
+        <input type="text" name="duration_ms" id="duration_ms" placeholder="Duration in milliseconds" required><br>
+
+        <p><input type="submit" value="Submit"></p>
+    </form>
+</body>
+</html>
+
+

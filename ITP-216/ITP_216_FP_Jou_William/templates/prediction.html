@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Genre Prediction</title>
+    </head>
+    <body>
+        <h1>The predicted genre of the song you entered is: {{genre_prediction}} </h1>
+        <h2>Confusion Matrix of Model: The model has a mean accuracy of: {{accuracy}}</h2>
+            <img src="{{ url_for('plot_cm') }}" alt="Confusion Matrix">
+
+    </body>
+</html>

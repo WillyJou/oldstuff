@@ -1,0 +1,4069 @@
+[
+    {
+        "course_id": "SPAN-101",
+        "course_name": "Introduction to Spanish",
+        "professor_name": "Cameron Gibson",
+        "grades": {
+            "A": 43,
+            "B": 39,
+            "C": 45,
+            "D": 16,
+            "F": 24
+        },
+        "enrolled_students": 167,
+        "spots_available": 177,
+        "units": 1,
+        "department": "Spanish",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "CHEM-366",
+        "course_name": "Thermodynamics",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 25,
+            "B": 3,
+            "C": 5,
+            "D": 17,
+            "F": 0
+        },
+        "enrolled_students": 50,
+        "spots_available": 57,
+        "units": 2,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-207"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "MECH-300",
+        "course_name": "Statics",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 5,
+            "B": 49,
+            "C": 3,
+            "D": 13,
+            "F": 18
+        },
+        "enrolled_students": 88,
+        "spots_available": 92,
+        "units": 3,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-452",
+            "MECH-306",
+            "MECH-252"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "BIOM-325",
+        "course_name": "Biotransport",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 48,
+            "B": 43,
+            "C": 32,
+            "D": 18,
+            "F": 44
+        },
+        "enrolled_students": 185,
+        "spots_available": 189,
+        "units": 2,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-249"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "INDU-396",
+        "course_name": "Engineering Economy",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 33,
+            "B": 39,
+            "C": 18,
+            "D": 26,
+            "F": 26
+        },
+        "enrolled_students": 142,
+        "spots_available": 156,
+        "units": 4,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-255"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "MECH-258",
+        "course_name": "Thermodynamics",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 46,
+            "B": 46,
+            "C": 44,
+            "D": 20,
+            "F": 0
+        },
+        "enrolled_students": 156,
+        "spots_available": 173,
+        "units": 1,
+        "department": "Mechanical Engineering",
+        "prerequisites": [],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "INDU-191",
+        "course_name": "Human Factors Engineering",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 29,
+            "B": 41,
+            "C": 50,
+            "D": 5,
+            "F": 23
+        },
+        "enrolled_students": 148,
+        "spots_available": 155,
+        "units": 3,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "CHEM-495",
+        "course_name": "Thermodynamics",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 48,
+            "B": 12,
+            "C": 16,
+            "D": 17,
+            "F": 30
+        },
+        "enrolled_students": 123,
+        "spots_available": 141,
+        "units": 4,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-344",
+            "CHEM-177"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "AERO-417",
+        "course_name": "Control of Aerospace Systems",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 36,
+            "B": 31,
+            "C": 28,
+            "D": 25,
+            "F": 27
+        },
+        "enrolled_students": 147,
+        "spots_available": 160,
+        "units": 3,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-313",
+            "AERO-391",
+            "AERO-441"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "COMP-457",
+        "course_name": "Algorithms",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 23,
+            "B": 46,
+            "C": 28,
+            "D": 8,
+            "F": 17
+        },
+        "enrolled_students": 122,
+        "spots_available": 133,
+        "units": 3,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-405",
+            "COMP-123",
+            "COMP-267"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "INDU-319",
+        "course_name": "Project Management",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 3,
+            "B": 26,
+            "C": 6,
+            "D": 33,
+            "F": 21
+        },
+        "enrolled_students": 89,
+        "spots_available": 102,
+        "units": 2,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-123",
+            "INDU-195"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "AERO-122",
+        "course_name": "Spacecraft Dynamics",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 49,
+            "B": 41,
+            "C": 28,
+            "D": 14,
+            "F": 25
+        },
+        "enrolled_students": 157,
+        "spots_available": 174,
+        "units": 1,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-429",
+            "AERO-430",
+            "AERO-395"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "AERO-146",
+        "course_name": "Aircraft Design",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 41,
+            "B": 22,
+            "C": 27,
+            "D": 10,
+            "F": 43
+        },
+        "enrolled_students": 143,
+        "spots_available": 145,
+        "units": 4,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-414"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CIVI-477",
+        "course_name": "Materials Engineering",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 12,
+            "B": 34,
+            "C": 30,
+            "D": 49,
+            "F": 23
+        },
+        "enrolled_students": 148,
+        "spots_available": 150,
+        "units": 4,
+        "department": "Civil Engineering",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CHEM-248",
+        "course_name": "Transport Phenomena",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 1,
+            "B": 1,
+            "C": 24,
+            "D": 27,
+            "F": 20
+        },
+        "enrolled_students": 73,
+        "spots_available": 92,
+        "units": 2,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-243",
+            "CHEM-176"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "BIOM-104",
+        "course_name": "Biomedical Signal Processing",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 23,
+            "B": 36,
+            "C": 49,
+            "D": 49,
+            "F": 27
+        },
+        "enrolled_students": 184,
+        "spots_available": 187,
+        "units": 4,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-276",
+            "BIOM-366"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "COMP-125",
+        "course_name": "Data Structures",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 26,
+            "B": 42,
+            "C": 19,
+            "D": 7,
+            "F": 25
+        },
+        "enrolled_students": 119,
+        "spots_available": 129,
+        "units": 4,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-203",
+            "COMP-316"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CHEM-445",
+        "course_name": "Transport Phenomena",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 8,
+            "B": 9,
+            "C": 26,
+            "D": 34,
+            "F": 41
+        },
+        "enrolled_students": 118,
+        "spots_available": 135,
+        "units": 4,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-404",
+            "CHEM-427",
+            "CHEM-476"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CHEM-419",
+        "course_name": "Transport Phenomena",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 15,
+            "B": 20,
+            "C": 10,
+            "D": 27,
+            "F": 15
+        },
+        "enrolled_students": 87,
+        "spots_available": 105,
+        "units": 1,
+        "department": "Chemical Engineering",
+        "prerequisites": [],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "MECH-179",
+        "course_name": "Dynamics",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 5,
+            "B": 44,
+            "C": 17,
+            "D": 28,
+            "F": 21
+        },
+        "enrolled_students": 115,
+        "spots_available": 124,
+        "units": 1,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-427"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CHEM-569",
+        "course_name": "Process Design",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 41,
+            "B": 42,
+            "C": 44,
+            "D": 10,
+            "F": 33
+        },
+        "enrolled_students": 170,
+        "spots_available": 174,
+        "units": 4,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-320",
+            "CHEM-102"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "CHEM-500",
+        "course_name": "Process Dynamics and Control",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 13,
+            "B": 31,
+            "C": 6,
+            "D": 12,
+            "F": 44
+        },
+        "enrolled_students": 106,
+        "spots_available": 116,
+        "units": 1,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-306",
+            "CHEM-173",
+            "CHEM-484"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "BIOM-318",
+        "course_name": "Tissue Engineering",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 37,
+            "B": 12,
+            "C": 8,
+            "D": 9,
+            "F": 6
+        },
+        "enrolled_students": 72,
+        "spots_available": 73,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-370",
+            "BIOM-125",
+            "BIOM-264"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "BIOM-312",
+        "course_name": "Biotransport",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 8,
+            "B": 19,
+            "C": 4,
+            "D": 45,
+            "F": 0
+        },
+        "enrolled_students": 76,
+        "spots_available": 77,
+        "units": 2,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-429",
+            "BIOM-332"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CIVI-563",
+        "course_name": "Surveying",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 29,
+            "B": 3,
+            "C": 36,
+            "D": 23,
+            "F": 36
+        },
+        "enrolled_students": 127,
+        "spots_available": 145,
+        "units": 3,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-314"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "AERO-297",
+        "course_name": "Aircraft Design",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 5,
+            "B": 9,
+            "C": 37,
+            "D": 38,
+            "F": 37
+        },
+        "enrolled_students": 126,
+        "spots_available": 129,
+        "units": 2,
+        "department": "Aerospace Engineering",
+        "prerequisites": [],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "INDU-409",
+        "course_name": "Engineering Economy",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 10,
+            "B": 18,
+            "C": 34,
+            "D": 35,
+            "F": 41
+        },
+        "enrolled_students": 138,
+        "spots_available": 145,
+        "units": 1,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-179",
+            "INDU-430"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CIVI-564",
+        "course_name": "Transportation Engineering",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 16,
+            "B": 22,
+            "C": 44,
+            "D": 24,
+            "F": 13
+        },
+        "enrolled_students": 119,
+        "spots_available": 138,
+        "units": 3,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-225"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "BIOM-208",
+        "course_name": "Biotransport",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 15,
+            "B": 7,
+            "C": 9,
+            "D": 25,
+            "F": 42
+        },
+        "enrolled_students": 98,
+        "spots_available": 110,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-423",
+            "BIOM-166"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "INDU-229",
+        "course_name": "Quality Control",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 18,
+            "B": 47,
+            "C": 11,
+            "D": 49,
+            "F": 30
+        },
+        "enrolled_students": 155,
+        "spots_available": 158,
+        "units": 3,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "COMP-487",
+        "course_name": "Operating Systems",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 35,
+            "B": 23,
+            "C": 13,
+            "D": 34,
+            "F": 19
+        },
+        "enrolled_students": 124,
+        "spots_available": 134,
+        "units": 4,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-157"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CHEM-105",
+        "course_name": "Chemical Process Principles",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 19,
+            "B": 9,
+            "C": 34,
+            "D": 29,
+            "F": 41
+        },
+        "enrolled_students": 132,
+        "spots_available": 148,
+        "units": 3,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-488",
+            "CHEM-223",
+            "CHEM-121"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "CIVI-549",
+        "course_name": "Geotechnical Engineering",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 0,
+            "B": 12,
+            "C": 46,
+            "D": 44,
+            "F": 26
+        },
+        "enrolled_students": 128,
+        "spots_available": 148,
+        "units": 4,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-260",
+            "CIVI-204",
+            "CIVI-445"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "MECH-334",
+        "course_name": "Thermodynamics",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 22,
+            "B": 33,
+            "C": 46,
+            "D": 37,
+            "F": 13
+        },
+        "enrolled_students": 151,
+        "spots_available": 164,
+        "units": 4,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-329",
+            "MECH-245",
+            "MECH-234"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "AERO-178",
+        "course_name": "Flight Mechanics",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 46,
+            "B": 6,
+            "C": 15,
+            "D": 20,
+            "F": 20
+        },
+        "enrolled_students": 107,
+        "spots_available": 124,
+        "units": 3,
+        "department": "Aerospace Engineering",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "AERO-595",
+        "course_name": "Flight Mechanics",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 41,
+            "B": 41,
+            "C": 26,
+            "D": 34,
+            "F": 7
+        },
+        "enrolled_students": 149,
+        "spots_available": 158,
+        "units": 1,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-436",
+            "AERO-238",
+            "AERO-138"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "ELEC-579",
+        "course_name": "Signal Processing",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 31,
+            "B": 5,
+            "C": 41,
+            "D": 35,
+            "F": 49
+        },
+        "enrolled_students": 161,
+        "spots_available": 163,
+        "units": 2,
+        "department": "Electrical Engineering",
+        "prerequisites": [],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CHEM-369",
+        "course_name": "Thermodynamics",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 50,
+            "B": 12,
+            "C": 48,
+            "D": 43,
+            "F": 25
+        },
+        "enrolled_students": 178,
+        "spots_available": 185,
+        "units": 1,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-241"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "COMP-405",
+        "course_name": "Database Systems",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 23,
+            "B": 26,
+            "C": 8,
+            "D": 20,
+            "F": 47
+        },
+        "enrolled_students": 124,
+        "spots_available": 125,
+        "units": 2,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-434",
+            "COMP-316",
+            "COMP-313"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "BIOM-353",
+        "course_name": "Biomaterials",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 50,
+            "B": 15,
+            "C": 28,
+            "D": 46,
+            "F": 2
+        },
+        "enrolled_students": 141,
+        "spots_available": 161,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "COMP-247",
+        "course_name": "Computer Networks",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 3,
+            "B": 24,
+            "C": 5,
+            "D": 24,
+            "F": 28
+        },
+        "enrolled_students": 84,
+        "spots_available": 93,
+        "units": 4,
+        "department": "Computer Science",
+        "prerequisites": [],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "ELEC-371",
+        "course_name": "Electromagnetics",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 19,
+            "B": 17,
+            "C": 22,
+            "D": 31,
+            "F": 8
+        },
+        "enrolled_students": 97,
+        "spots_available": 111,
+        "units": 1,
+        "department": "Electrical Engineering",
+        "prerequisites": [
+            "ELEC-352"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CIVI-175",
+        "course_name": "Geotechnical Engineering",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 33,
+            "B": 19,
+            "C": 30,
+            "D": 17,
+            "F": 47
+        },
+        "enrolled_students": 146,
+        "spots_available": 146,
+        "units": 2,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-384",
+            "CIVI-205",
+            "CIVI-413"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "INDU-326",
+        "course_name": "Supply Chain Management",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 25,
+            "B": 28,
+            "C": 37,
+            "D": 11,
+            "F": 27
+        },
+        "enrolled_students": 128,
+        "spots_available": 130,
+        "units": 4,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "AERO-130",
+        "course_name": "Flight Mechanics",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 41,
+            "B": 37,
+            "C": 16,
+            "D": 26,
+            "F": 11
+        },
+        "enrolled_students": 131,
+        "spots_available": 134,
+        "units": 3,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-402"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CHEM-100",
+        "course_name": "Biochemical Engineering",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 34,
+            "B": 14,
+            "C": 0,
+            "D": 44,
+            "F": 26
+        },
+        "enrolled_students": 118,
+        "spots_available": 128,
+        "units": 1,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-114"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "BIOM-324",
+        "course_name": "Biomedical Signal Processing",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 0,
+            "B": 16,
+            "C": 35,
+            "D": 19,
+            "F": 7
+        },
+        "enrolled_students": 77,
+        "spots_available": 94,
+        "units": 3,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-416"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "BIOM-465",
+        "course_name": "Biomedical Signal Processing",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 40,
+            "B": 23,
+            "C": 0,
+            "D": 16,
+            "F": 23
+        },
+        "enrolled_students": 102,
+        "spots_available": 107,
+        "units": 2,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-140"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "COMP-430",
+        "course_name": "Introduction to Programming",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 38,
+            "B": 26,
+            "C": 10,
+            "D": 43,
+            "F": 1
+        },
+        "enrolled_students": 118,
+        "spots_available": 131,
+        "units": 3,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-496",
+            "COMP-346"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "AERO-106",
+        "course_name": "Orbital Mechanics",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 8,
+            "B": 11,
+            "C": 9,
+            "D": 49,
+            "F": 2
+        },
+        "enrolled_students": 79,
+        "spots_available": 98,
+        "units": 4,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-353",
+            "AERO-444"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "BIOM-498",
+        "course_name": "Biomechanics",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 21,
+            "B": 50,
+            "C": 36,
+            "D": 2,
+            "F": 23
+        },
+        "enrolled_students": 132,
+        "spots_available": 142,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-183"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "MECH-494",
+        "course_name": "Mechanical Design",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 46,
+            "B": 8,
+            "C": 18,
+            "D": 46,
+            "F": 26
+        },
+        "enrolled_students": 144,
+        "spots_available": 155,
+        "units": 2,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-464",
+            "MECH-445"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "MECH-500",
+        "course_name": "Dynamics",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 33,
+            "B": 10,
+            "C": 20,
+            "D": 45,
+            "F": 18
+        },
+        "enrolled_students": 126,
+        "spots_available": 126,
+        "units": 3,
+        "department": "Mechanical Engineering",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "INDU-291",
+        "course_name": "Operations Research",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 38,
+            "B": 4,
+            "C": 30,
+            "D": 23,
+            "F": 39
+        },
+        "enrolled_students": 134,
+        "spots_available": 142,
+        "units": 2,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-200",
+            "INDU-272"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "CIVI-132",
+        "course_name": "Surveying",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 43,
+            "B": 33,
+            "C": 13,
+            "D": 44,
+            "F": 6
+        },
+        "enrolled_students": 139,
+        "spots_available": 148,
+        "units": 4,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-497",
+            "CIVI-107"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CHEM-566",
+        "course_name": "Chemical Reaction Engineering",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 6,
+            "B": 25,
+            "C": 46,
+            "D": 8,
+            "F": 0
+        },
+        "enrolled_students": 85,
+        "spots_available": 95,
+        "units": 2,
+        "department": "Chemical Engineering",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "COMP-337",
+        "course_name": "Operating Systems",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 6,
+            "B": 31,
+            "C": 43,
+            "D": 23,
+            "F": 15
+        },
+        "enrolled_students": 118,
+        "spots_available": 130,
+        "units": 3,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-181",
+            "COMP-320",
+            "COMP-470"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "MECH-130",
+        "course_name": "Thermodynamics",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 25,
+            "B": 18,
+            "C": 19,
+            "D": 0,
+            "F": 13
+        },
+        "enrolled_students": 75,
+        "spots_available": 76,
+        "units": 2,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-329",
+            "MECH-371",
+            "MECH-479"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "AERO-154",
+        "course_name": "Flight Mechanics",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 34,
+            "B": 33,
+            "C": 5,
+            "D": 40,
+            "F": 23
+        },
+        "enrolled_students": 135,
+        "spots_available": 141,
+        "units": 3,
+        "department": "Aerospace Engineering",
+        "prerequisites": [],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "MECH-551",
+        "course_name": "Heat Transfer",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 24,
+            "B": 27,
+            "C": 6,
+            "D": 31,
+            "F": 33
+        },
+        "enrolled_students": 121,
+        "spots_available": 132,
+        "units": 3,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-335",
+            "MECH-335"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CIVI-350",
+        "course_name": "Hydraulics",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 0,
+            "B": 25,
+            "C": 1,
+            "D": 32,
+            "F": 14
+        },
+        "enrolled_students": 72,
+        "spots_available": 87,
+        "units": 2,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-100",
+            "CIVI-180",
+            "CIVI-245"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CIVI-463",
+        "course_name": "Hydraulics",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 31,
+            "B": 50,
+            "C": 35,
+            "D": 11,
+            "F": 14
+        },
+        "enrolled_students": 141,
+        "spots_available": 156,
+        "units": 2,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-382",
+            "CIVI-472",
+            "CIVI-322"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "MECH-145",
+        "course_name": "Manufacturing Processes",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 40,
+            "B": 24,
+            "C": 49,
+            "D": 47,
+            "F": 12
+        },
+        "enrolled_students": 172,
+        "spots_available": 191,
+        "units": 3,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-435",
+            "MECH-411"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "BIOM-585",
+        "course_name": "Biotransport",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 30,
+            "B": 8,
+            "C": 40,
+            "D": 40,
+            "F": 43
+        },
+        "enrolled_students": 161,
+        "spots_available": 179,
+        "units": 3,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-195",
+            "BIOM-358",
+            "BIOM-472"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "ELEC-319",
+        "course_name": "Signal Processing",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 35,
+            "B": 27,
+            "C": 15,
+            "D": 5,
+            "F": 22
+        },
+        "enrolled_students": 104,
+        "spots_available": 109,
+        "units": 2,
+        "department": "Electrical Engineering",
+        "prerequisites": [
+            "ELEC-208"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "CIVI-198",
+        "course_name": "Structural Analysis",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 2,
+            "B": 43,
+            "C": 39,
+            "D": 30,
+            "F": 42
+        },
+        "enrolled_students": 156,
+        "spots_available": 175,
+        "units": 4,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-428",
+            "CIVI-170"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "MECH-362",
+        "course_name": "Manufacturing Processes",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 2,
+            "B": 14,
+            "C": 48,
+            "D": 26,
+            "F": 36
+        },
+        "enrolled_students": 126,
+        "spots_available": 127,
+        "units": 4,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-495"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "AERO-404",
+        "course_name": "Aerospace Structures",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 34,
+            "B": 39,
+            "C": 48,
+            "D": 22,
+            "F": 3
+        },
+        "enrolled_students": 146,
+        "spots_available": 164,
+        "units": 1,
+        "department": "Aerospace Engineering",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "CIVI-346",
+        "course_name": "Transportation Engineering",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 12,
+            "B": 49,
+            "C": 23,
+            "D": 42,
+            "F": 25
+        },
+        "enrolled_students": 151,
+        "spots_available": 152,
+        "units": 1,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-301",
+            "CIVI-190",
+            "CIVI-104"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "BIOM-259",
+        "course_name": "Biomaterials",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 29,
+            "B": 13,
+            "C": 37,
+            "D": 12,
+            "F": 23
+        },
+        "enrolled_students": 114,
+        "spots_available": 126,
+        "units": 4,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-376"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "AERO-193",
+        "course_name": "Spacecraft Dynamics",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 26,
+            "B": 19,
+            "C": 28,
+            "D": 34,
+            "F": 38
+        },
+        "enrolled_students": 145,
+        "spots_available": 157,
+        "units": 4,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-208",
+            "AERO-214"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "INDU-456",
+        "course_name": "Production Planning",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 25,
+            "B": 35,
+            "C": 34,
+            "D": 29,
+            "F": 15
+        },
+        "enrolled_students": 138,
+        "spots_available": 141,
+        "units": 2,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-457",
+            "INDU-303"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "COMP-461",
+        "course_name": "Artificial Intelligence",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 11,
+            "B": 5,
+            "C": 42,
+            "D": 19,
+            "F": 37
+        },
+        "enrolled_students": 114,
+        "spots_available": 125,
+        "units": 3,
+        "department": "Computer Science",
+        "prerequisites": [],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "AERO-272",
+        "course_name": "Aircraft Design",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 24,
+            "B": 7,
+            "C": 42,
+            "D": 29,
+            "F": 12
+        },
+        "enrolled_students": 114,
+        "spots_available": 115,
+        "units": 1,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-366",
+            "AERO-367",
+            "AERO-259"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "MECH-389",
+        "course_name": "Mechanical Design",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 0,
+            "B": 3,
+            "C": 2,
+            "D": 41,
+            "F": 33
+        },
+        "enrolled_students": 79,
+        "spots_available": 87,
+        "units": 2,
+        "department": "Mechanical Engineering",
+        "prerequisites": [],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "ELEC-503",
+        "course_name": "Communication Systems",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 27,
+            "B": 4,
+            "C": 17,
+            "D": 12,
+            "F": 41
+        },
+        "enrolled_students": 101,
+        "spots_available": 113,
+        "units": 4,
+        "department": "Electrical Engineering",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "CIVI-582",
+        "course_name": "Construction Management",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 12,
+            "B": 34,
+            "C": 34,
+            "D": 37,
+            "F": 0
+        },
+        "enrolled_students": 117,
+        "spots_available": 133,
+        "units": 2,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-419",
+            "CIVI-213"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CHEM-191",
+        "course_name": "Chemical Process Principles",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 43,
+            "B": 35,
+            "C": 13,
+            "D": 34,
+            "F": 1
+        },
+        "enrolled_students": 126,
+        "spots_available": 135,
+        "units": 1,
+        "department": "Chemical Engineering",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CHEM-174",
+        "course_name": "Biochemical Engineering",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 43,
+            "B": 19,
+            "C": 8,
+            "D": 2,
+            "F": 48
+        },
+        "enrolled_students": 120,
+        "spots_available": 123,
+        "units": 4,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-182",
+            "CHEM-130",
+            "CHEM-133"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CHEM-364",
+        "course_name": "Transport Phenomena",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 24,
+            "B": 10,
+            "C": 34,
+            "D": 43,
+            "F": 21
+        },
+        "enrolled_students": 132,
+        "spots_available": 146,
+        "units": 3,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-151"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "BIOM-494",
+        "course_name": "Biomaterials",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 31,
+            "B": 5,
+            "C": 8,
+            "D": 14,
+            "F": 2
+        },
+        "enrolled_students": 60,
+        "spots_available": 62,
+        "units": 4,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-151"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CIVI-521",
+        "course_name": "Transportation Engineering",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 47,
+            "B": 32,
+            "C": 36,
+            "D": 44,
+            "F": 5
+        },
+        "enrolled_students": 164,
+        "spots_available": 165,
+        "units": 2,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-135",
+            "CIVI-364"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "AERO-352",
+        "course_name": "Control of Aerospace Systems",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 31,
+            "B": 30,
+            "C": 0,
+            "D": 32,
+            "F": 29
+        },
+        "enrolled_students": 122,
+        "spots_available": 141,
+        "units": 4,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-495",
+            "AERO-425"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "COMP-322",
+        "course_name": "Operating Systems",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 13,
+            "B": 41,
+            "C": 46,
+            "D": 24,
+            "F": 28
+        },
+        "enrolled_students": 152,
+        "spots_available": 167,
+        "units": 4,
+        "department": "Computer Science",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "MECH-277",
+        "course_name": "Manufacturing Processes",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 48,
+            "B": 3,
+            "C": 19,
+            "D": 36,
+            "F": 29
+        },
+        "enrolled_students": 135,
+        "spots_available": 152,
+        "units": 3,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-303"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CHEM-409",
+        "course_name": "Materials Science",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 4,
+            "B": 34,
+            "C": 31,
+            "D": 4,
+            "F": 15
+        },
+        "enrolled_students": 88,
+        "spots_available": 102,
+        "units": 2,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-461",
+            "CHEM-186"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CIVI-291",
+        "course_name": "Materials Engineering",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 19,
+            "B": 14,
+            "C": 20,
+            "D": 36,
+            "F": 27
+        },
+        "enrolled_students": 116,
+        "spots_available": 120,
+        "units": 2,
+        "department": "Civil Engineering",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "INDU-381",
+        "course_name": "Supply Chain Management",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 38,
+            "B": 13,
+            "C": 22,
+            "D": 19,
+            "F": 44
+        },
+        "enrolled_students": 136,
+        "spots_available": 143,
+        "units": 3,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-255"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "BIOM-247",
+        "course_name": "Bioinstrumentation",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 36,
+            "B": 47,
+            "C": 37,
+            "D": 26,
+            "F": 40
+        },
+        "enrolled_students": 186,
+        "spots_available": 193,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-108"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "COMP-487",
+        "course_name": "Operating Systems",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 43,
+            "B": 11,
+            "C": 40,
+            "D": 6,
+            "F": 47
+        },
+        "enrolled_students": 147,
+        "spots_available": 153,
+        "units": 4,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-103"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "COMP-168",
+        "course_name": "Data Structures",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 32,
+            "B": 47,
+            "C": 18,
+            "D": 16,
+            "F": 49
+        },
+        "enrolled_students": 162,
+        "spots_available": 165,
+        "units": 3,
+        "department": "Computer Science",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "BIOM-410",
+        "course_name": "Tissue Engineering",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 44,
+            "B": 16,
+            "C": 24,
+            "D": 26,
+            "F": 13
+        },
+        "enrolled_students": 123,
+        "spots_available": 133,
+        "units": 3,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-454",
+            "BIOM-295"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "CHEM-390",
+        "course_name": "Chemical Reaction Engineering",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 0,
+            "B": 9,
+            "C": 26,
+            "D": 42,
+            "F": 3
+        },
+        "enrolled_students": 80,
+        "spots_available": 87,
+        "units": 3,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-313",
+            "CHEM-213",
+            "CHEM-233"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CIVI-288",
+        "course_name": "Construction Management",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 6,
+            "B": 37,
+            "C": 10,
+            "D": 22,
+            "F": 24
+        },
+        "enrolled_students": 99,
+        "spots_available": 113,
+        "units": 4,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-457",
+            "CIVI-456",
+            "CIVI-181"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "INDU-378",
+        "course_name": "Human Factors Engineering",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 22,
+            "B": 46,
+            "C": 32,
+            "D": 20,
+            "F": 32
+        },
+        "enrolled_students": 152,
+        "spots_available": 166,
+        "units": 2,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-292"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CHEM-500",
+        "course_name": "Biochemical Engineering",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 0,
+            "B": 21,
+            "C": 32,
+            "D": 45,
+            "F": 34
+        },
+        "enrolled_students": 132,
+        "spots_available": 150,
+        "units": 1,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-261"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "INDU-412",
+        "course_name": "Human Factors Engineering",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 8,
+            "B": 32,
+            "C": 21,
+            "D": 36,
+            "F": 11
+        },
+        "enrolled_students": 108,
+        "spots_available": 115,
+        "units": 4,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-216",
+            "INDU-449"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "AERO-187",
+        "course_name": "Aerodynamics",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 29,
+            "B": 35,
+            "C": 2,
+            "D": 15,
+            "F": 24
+        },
+        "enrolled_students": 105,
+        "spots_available": 105,
+        "units": 2,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-224",
+            "AERO-141",
+            "AERO-271"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "COMP-596",
+        "course_name": "Operating Systems",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 13,
+            "B": 50,
+            "C": 21,
+            "D": 37,
+            "F": 48
+        },
+        "enrolled_students": 169,
+        "spots_available": 178,
+        "units": 1,
+        "department": "Computer Science",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "AERO-109",
+        "course_name": "Orbital Mechanics",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 39,
+            "B": 24,
+            "C": 38,
+            "D": 37,
+            "F": 28
+        },
+        "enrolled_students": 166,
+        "spots_available": 179,
+        "units": 4,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-328",
+            "AERO-192"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "INDU-115",
+        "course_name": "Quality Control",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 19,
+            "B": 41,
+            "C": 29,
+            "D": 35,
+            "F": 1
+        },
+        "enrolled_students": 125,
+        "spots_available": 142,
+        "units": 4,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CHEM-188",
+        "course_name": "Chemical Process Principles",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 17,
+            "B": 32,
+            "C": 2,
+            "D": 17,
+            "F": 14
+        },
+        "enrolled_students": 82,
+        "spots_available": 91,
+        "units": 4,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-338",
+            "CHEM-221"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "CIVI-494",
+        "course_name": "Environmental Engineering",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 26,
+            "B": 37,
+            "C": 45,
+            "D": 48,
+            "F": 24
+        },
+        "enrolled_students": 180,
+        "spots_available": 194,
+        "units": 2,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-258",
+            "CIVI-248"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "BIOM-292",
+        "course_name": "Tissue Engineering",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 9,
+            "B": 39,
+            "C": 43,
+            "D": 38,
+            "F": 24
+        },
+        "enrolled_students": 153,
+        "spots_available": 165,
+        "units": 3,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-127"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "ELEC-548",
+        "course_name": "Electromagnetics",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 33,
+            "B": 44,
+            "C": 29,
+            "D": 48,
+            "F": 14
+        },
+        "enrolled_students": 168,
+        "spots_available": 186,
+        "units": 3,
+        "department": "Electrical Engineering",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CIVI-372",
+        "course_name": "Hydraulics",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 6,
+            "B": 43,
+            "C": 2,
+            "D": 14,
+            "F": 30
+        },
+        "enrolled_students": 95,
+        "spots_available": 101,
+        "units": 1,
+        "department": "Civil Engineering",
+        "prerequisites": [],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "ELEC-368",
+        "course_name": "Communication Systems",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 5,
+            "B": 8,
+            "C": 36,
+            "D": 19,
+            "F": 30
+        },
+        "enrolled_students": 98,
+        "spots_available": 114,
+        "units": 4,
+        "department": "Electrical Engineering",
+        "prerequisites": [
+            "ELEC-188"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "INDU-514",
+        "course_name": "Operations Research",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 9,
+            "B": 21,
+            "C": 33,
+            "D": 50,
+            "F": 15
+        },
+        "enrolled_students": 128,
+        "spots_available": 139,
+        "units": 3,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-104",
+            "INDU-151",
+            "INDU-485"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "ELEC-549",
+        "course_name": "Microelectronics",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 22,
+            "B": 13,
+            "C": 33,
+            "D": 17,
+            "F": 13
+        },
+        "enrolled_students": 98,
+        "spots_available": 102,
+        "units": 1,
+        "department": "Electrical Engineering",
+        "prerequisites": [
+            "ELEC-475",
+            "ELEC-339"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CIVI-384",
+        "course_name": "Environmental Engineering",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 34,
+            "B": 1,
+            "C": 11,
+            "D": 13,
+            "F": 16
+        },
+        "enrolled_students": 75,
+        "spots_available": 91,
+        "units": 1,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-154",
+            "CIVI-311"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "AERO-320",
+        "course_name": "Propulsion",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 33,
+            "B": 31,
+            "C": 35,
+            "D": 3,
+            "F": 41
+        },
+        "enrolled_students": 143,
+        "spots_available": 146,
+        "units": 1,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-236",
+            "AERO-368"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "MECH-322",
+        "course_name": "Control Systems",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 36,
+            "B": 8,
+            "C": 2,
+            "D": 8,
+            "F": 37
+        },
+        "enrolled_students": 91,
+        "spots_available": 103,
+        "units": 2,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-133",
+            "MECH-412"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "COMP-202",
+        "course_name": "Introduction to Programming",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 48,
+            "B": 19,
+            "C": 28,
+            "D": 22,
+            "F": 24
+        },
+        "enrolled_students": 141,
+        "spots_available": 153,
+        "units": 2,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-407"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "CIVI-467",
+        "course_name": "Materials Engineering",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 17,
+            "B": 8,
+            "C": 28,
+            "D": 15,
+            "F": 18
+        },
+        "enrolled_students": 86,
+        "spots_available": 89,
+        "units": 2,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-438"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "COMP-105",
+        "course_name": "Machine Learning",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 14,
+            "B": 47,
+            "C": 29,
+            "D": 1,
+            "F": 41
+        },
+        "enrolled_students": 132,
+        "spots_available": 142,
+        "units": 3,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-147",
+            "COMP-304",
+            "COMP-444"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "BIOM-454",
+        "course_name": "Medical Imaging",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 50,
+            "B": 8,
+            "C": 8,
+            "D": 32,
+            "F": 24
+        },
+        "enrolled_students": 122,
+        "spots_available": 141,
+        "units": 3,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-447"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CHEM-504",
+        "course_name": "Process Design",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 44,
+            "B": 38,
+            "C": 21,
+            "D": 49,
+            "F": 1
+        },
+        "enrolled_students": 153,
+        "spots_available": 164,
+        "units": 1,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-276",
+            "CHEM-379",
+            "CHEM-130"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "ELEC-191",
+        "course_name": "Communication Systems",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 22,
+            "B": 30,
+            "C": 29,
+            "D": 16,
+            "F": 23
+        },
+        "enrolled_students": 120,
+        "spots_available": 133,
+        "units": 1,
+        "department": "Electrical Engineering",
+        "prerequisites": [
+            "ELEC-484",
+            "ELEC-349",
+            "ELEC-305"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "ELEC-106",
+        "course_name": "Digital Systems",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 11,
+            "B": 26,
+            "C": 14,
+            "D": 10,
+            "F": 11
+        },
+        "enrolled_students": 72,
+        "spots_available": 87,
+        "units": 1,
+        "department": "Electrical Engineering",
+        "prerequisites": [
+            "ELEC-455"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "INDU-558",
+        "course_name": "Human Factors Engineering",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 33,
+            "B": 12,
+            "C": 22,
+            "D": 22,
+            "F": 2
+        },
+        "enrolled_students": 91,
+        "spots_available": 101,
+        "units": 4,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "BIOM-589",
+        "course_name": "Biomedical Systems",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 28,
+            "B": 35,
+            "C": 36,
+            "D": 41,
+            "F": 16
+        },
+        "enrolled_students": 156,
+        "spots_available": 176,
+        "units": 3,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-434",
+            "BIOM-430",
+            "BIOM-278"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "BIOM-411",
+        "course_name": "Bioinstrumentation",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 50,
+            "B": 37,
+            "C": 15,
+            "D": 47,
+            "F": 26
+        },
+        "enrolled_students": 175,
+        "spots_available": 178,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-495",
+            "BIOM-236"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CIVI-363",
+        "course_name": "Materials Engineering",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 48,
+            "B": 8,
+            "C": 6,
+            "D": 28,
+            "F": 42
+        },
+        "enrolled_students": 132,
+        "spots_available": 136,
+        "units": 4,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-392",
+            "CIVI-168",
+            "CIVI-355"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CHEM-447",
+        "course_name": "Biochemical Engineering",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 45,
+            "B": 0,
+            "C": 46,
+            "D": 14,
+            "F": 4
+        },
+        "enrolled_students": 109,
+        "spots_available": 127,
+        "units": 4,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-129",
+            "CHEM-257",
+            "CHEM-252"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "CIVI-351",
+        "course_name": "Structural Analysis",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 27,
+            "B": 35,
+            "C": 42,
+            "D": 15,
+            "F": 34
+        },
+        "enrolled_students": 153,
+        "spots_available": 153,
+        "units": 4,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-354",
+            "CIVI-101",
+            "CIVI-415"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "BIOM-534",
+        "course_name": "Biotransport",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 33,
+            "B": 46,
+            "C": 7,
+            "D": 34,
+            "F": 39
+        },
+        "enrolled_students": 159,
+        "spots_available": 159,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-176",
+            "BIOM-397"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "MECH-137",
+        "course_name": "Manufacturing Processes",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 37,
+            "B": 11,
+            "C": 40,
+            "D": 23,
+            "F": 33
+        },
+        "enrolled_students": 144,
+        "spots_available": 160,
+        "units": 2,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-223"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CIVI-340",
+        "course_name": "Environmental Engineering",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 15,
+            "B": 42,
+            "C": 36,
+            "D": 33,
+            "F": 33
+        },
+        "enrolled_students": 159,
+        "spots_available": 178,
+        "units": 3,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-173",
+            "CIVI-215"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "COMP-159",
+        "course_name": "Data Structures",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 48,
+            "B": 1,
+            "C": 27,
+            "D": 49,
+            "F": 1
+        },
+        "enrolled_students": 126,
+        "spots_available": 141,
+        "units": 1,
+        "department": "Computer Science",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "AERO-312",
+        "course_name": "Propulsion",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 21,
+            "B": 47,
+            "C": 13,
+            "D": 44,
+            "F": 39
+        },
+        "enrolled_students": 164,
+        "spots_available": 169,
+        "units": 3,
+        "department": "Aerospace Engineering",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "COMP-443",
+        "course_name": "Database Systems",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 8,
+            "B": 42,
+            "C": 28,
+            "D": 23,
+            "F": 47
+        },
+        "enrolled_students": 148,
+        "spots_available": 153,
+        "units": 1,
+        "department": "Computer Science",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "INDU-469",
+        "course_name": "Systems Simulation",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 40,
+            "B": 36,
+            "C": 50,
+            "D": 27,
+            "F": 48
+        },
+        "enrolled_students": 201,
+        "spots_available": 202,
+        "units": 3,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-149",
+            "INDU-105",
+            "INDU-413"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CIVI-556",
+        "course_name": "Geotechnical Engineering",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 12,
+            "B": 47,
+            "C": 15,
+            "D": 14,
+            "F": 44
+        },
+        "enrolled_students": 132,
+        "spots_available": 135,
+        "units": 1,
+        "department": "Civil Engineering",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "AERO-418",
+        "course_name": "Aerospace Structures",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 35,
+            "B": 49,
+            "C": 48,
+            "D": 16,
+            "F": 31
+        },
+        "enrolled_students": 179,
+        "spots_available": 184,
+        "units": 4,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-151",
+            "AERO-116",
+            "AERO-456"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "BIOM-348",
+        "course_name": "Tissue Engineering",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 11,
+            "B": 18,
+            "C": 45,
+            "D": 43,
+            "F": 18
+        },
+        "enrolled_students": 135,
+        "spots_available": 136,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "BIOM-196",
+        "course_name": "Biomechanics",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 19,
+            "B": 46,
+            "C": 48,
+            "D": 28,
+            "F": 32
+        },
+        "enrolled_students": 173,
+        "spots_available": 185,
+        "units": 4,
+        "department": "Biomedical Engineering",
+        "prerequisites": [],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "CIVI-233",
+        "course_name": "Surveying",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 47,
+            "B": 23,
+            "C": 6,
+            "D": 35,
+            "F": 15
+        },
+        "enrolled_students": 126,
+        "spots_available": 132,
+        "units": 4,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-196"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "ELEC-371",
+        "course_name": "Circuit Analysis",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 49,
+            "B": 31,
+            "C": 14,
+            "D": 4,
+            "F": 38
+        },
+        "enrolled_students": 136,
+        "spots_available": 138,
+        "units": 4,
+        "department": "Electrical Engineering",
+        "prerequisites": [
+            "ELEC-251",
+            "ELEC-450",
+            "ELEC-376"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "CHEM-472",
+        "course_name": "Process Design",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 16,
+            "B": 17,
+            "C": 49,
+            "D": 24,
+            "F": 29
+        },
+        "enrolled_students": 135,
+        "spots_available": 137,
+        "units": 1,
+        "department": "Chemical Engineering",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "INDU-455",
+        "course_name": "Engineering Economy",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 14,
+            "B": 25,
+            "C": 24,
+            "D": 28,
+            "F": 30
+        },
+        "enrolled_students": 121,
+        "spots_available": 140,
+        "units": 3,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "BIOM-346",
+        "course_name": "Biomaterials",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 12,
+            "B": 14,
+            "C": 18,
+            "D": 6,
+            "F": 13
+        },
+        "enrolled_students": 63,
+        "spots_available": 77,
+        "units": 2,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-296",
+            "BIOM-433"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "INDU-202",
+        "course_name": "Human Factors Engineering",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 10,
+            "B": 42,
+            "C": 3,
+            "D": 23,
+            "F": 40
+        },
+        "enrolled_students": 118,
+        "spots_available": 135,
+        "units": 4,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-246",
+            "INDU-499"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "COMP-258",
+        "course_name": "Data Structures",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 5,
+            "B": 31,
+            "C": 19,
+            "D": 34,
+            "F": 41
+        },
+        "enrolled_students": 130,
+        "spots_available": 140,
+        "units": 1,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-232"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "INDU-381",
+        "course_name": "Engineering Economy",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 10,
+            "B": 29,
+            "C": 19,
+            "D": 22,
+            "F": 13
+        },
+        "enrolled_students": 93,
+        "spots_available": 108,
+        "units": 1,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-470",
+            "INDU-190"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "COMP-165",
+        "course_name": "Computer Networks",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 7,
+            "B": 27,
+            "C": 35,
+            "D": 31,
+            "F": 40
+        },
+        "enrolled_students": 140,
+        "spots_available": 141,
+        "units": 1,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-199"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "COMP-287",
+        "course_name": "Artificial Intelligence",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 7,
+            "B": 14,
+            "C": 49,
+            "D": 17,
+            "F": 30
+        },
+        "enrolled_students": 117,
+        "spots_available": 128,
+        "units": 2,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-453",
+            "COMP-205",
+            "COMP-351"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CHEM-202",
+        "course_name": "Process Design",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 41,
+            "B": 32,
+            "C": 21,
+            "D": 15,
+            "F": 16
+        },
+        "enrolled_students": 125,
+        "spots_available": 132,
+        "units": 2,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-175"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "COMP-448",
+        "course_name": "Machine Learning",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 41,
+            "B": 35,
+            "C": 13,
+            "D": 18,
+            "F": 17
+        },
+        "enrolled_students": 124,
+        "spots_available": 126,
+        "units": 3,
+        "department": "Computer Science",
+        "prerequisites": [],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "ELEC-525",
+        "course_name": "Circuit Analysis",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 5,
+            "B": 3,
+            "C": 10,
+            "D": 35,
+            "F": 31
+        },
+        "enrolled_students": 84,
+        "spots_available": 101,
+        "units": 1,
+        "department": "Electrical Engineering",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "COMP-366",
+        "course_name": "Machine Learning",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 14,
+            "B": 50,
+            "C": 50,
+            "D": 9,
+            "F": 35
+        },
+        "enrolled_students": 158,
+        "spots_available": 166,
+        "units": 2,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-310",
+            "COMP-170",
+            "COMP-492"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "COMP-236",
+        "course_name": "Operating Systems",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 13,
+            "B": 20,
+            "C": 43,
+            "D": 6,
+            "F": 12
+        },
+        "enrolled_students": 94,
+        "spots_available": 112,
+        "units": 3,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-419"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "MECH-336",
+        "course_name": "Manufacturing Processes",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 27,
+            "B": 21,
+            "C": 44,
+            "D": 34,
+            "F": 34
+        },
+        "enrolled_students": 160,
+        "spots_available": 171,
+        "units": 4,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-216"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "BIOM-574",
+        "course_name": "Biomedical Signal Processing",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 46,
+            "B": 11,
+            "C": 13,
+            "D": 19,
+            "F": 30
+        },
+        "enrolled_students": 119,
+        "spots_available": 138,
+        "units": 2,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-389"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "BIOM-552",
+        "course_name": "Bioinstrumentation",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 27,
+            "B": 20,
+            "C": 10,
+            "D": 4,
+            "F": 10
+        },
+        "enrolled_students": 71,
+        "spots_available": 71,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "BIOM-249",
+        "course_name": "Bioinstrumentation",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 43,
+            "B": 46,
+            "C": 41,
+            "D": 47,
+            "F": 40
+        },
+        "enrolled_students": 217,
+        "spots_available": 222,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-349",
+            "BIOM-185"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CIVI-505",
+        "course_name": "Structural Analysis",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 18,
+            "B": 28,
+            "C": 17,
+            "D": 7,
+            "F": 33
+        },
+        "enrolled_students": 103,
+        "spots_available": 116,
+        "units": 3,
+        "department": "Civil Engineering",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "INDU-577",
+        "course_name": "Human Factors Engineering",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 5,
+            "B": 48,
+            "C": 7,
+            "D": 38,
+            "F": 8
+        },
+        "enrolled_students": 106,
+        "spots_available": 106,
+        "units": 3,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-273"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "ELEC-521",
+        "course_name": "Digital Systems",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 23,
+            "B": 22,
+            "C": 3,
+            "D": 0,
+            "F": 12
+        },
+        "enrolled_students": 60,
+        "spots_available": 65,
+        "units": 4,
+        "department": "Electrical Engineering",
+        "prerequisites": [
+            "ELEC-244"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "INDU-435",
+        "course_name": "Quality Control",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 4,
+            "B": 50,
+            "C": 31,
+            "D": 17,
+            "F": 41
+        },
+        "enrolled_students": 143,
+        "spots_available": 157,
+        "units": 2,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-433"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "ELEC-305",
+        "course_name": "Signal Processing",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 26,
+            "B": 29,
+            "C": 26,
+            "D": 33,
+            "F": 21
+        },
+        "enrolled_students": 135,
+        "spots_available": 144,
+        "units": 3,
+        "department": "Electrical Engineering",
+        "prerequisites": [
+            "ELEC-310"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "AERO-286",
+        "course_name": "Control of Aerospace Systems",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 32,
+            "B": 14,
+            "C": 1,
+            "D": 40,
+            "F": 9
+        },
+        "enrolled_students": 96,
+        "spots_available": 98,
+        "units": 2,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-468",
+            "AERO-469",
+            "AERO-254"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "COMP-161",
+        "course_name": "Artificial Intelligence",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 10,
+            "B": 20,
+            "C": 26,
+            "D": 19,
+            "F": 14
+        },
+        "enrolled_students": 89,
+        "spots_available": 96,
+        "units": 1,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-294"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "COMP-156",
+        "course_name": "Algorithms",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 9,
+            "B": 21,
+            "C": 17,
+            "D": 26,
+            "F": 41
+        },
+        "enrolled_students": 114,
+        "spots_available": 124,
+        "units": 4,
+        "department": "Computer Science",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "COMP-519",
+        "course_name": "Database Systems",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 1,
+            "B": 28,
+            "C": 35,
+            "D": 15,
+            "F": 30
+        },
+        "enrolled_students": 109,
+        "spots_available": 112,
+        "units": 4,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-332"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "COMP-218",
+        "course_name": "Operating Systems",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 2,
+            "B": 49,
+            "C": 36,
+            "D": 30,
+            "F": 39
+        },
+        "enrolled_students": 156,
+        "spots_available": 159,
+        "units": 1,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-306"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "MECH-258",
+        "course_name": "Manufacturing Processes",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 17,
+            "B": 48,
+            "C": 28,
+            "D": 36,
+            "F": 35
+        },
+        "enrolled_students": 164,
+        "spots_available": 173,
+        "units": 2,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-155"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CIVI-474",
+        "course_name": "Materials Engineering",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 25,
+            "B": 5,
+            "C": 45,
+            "D": 14,
+            "F": 34
+        },
+        "enrolled_students": 123,
+        "spots_available": 140,
+        "units": 4,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-195"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CIVI-258",
+        "course_name": "Construction Management",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 34,
+            "B": 0,
+            "C": 17,
+            "D": 43,
+            "F": 20
+        },
+        "enrolled_students": 114,
+        "spots_available": 125,
+        "units": 4,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-405"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "INDU-317",
+        "course_name": "Human Factors Engineering",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 26,
+            "B": 32,
+            "C": 47,
+            "D": 48,
+            "F": 22
+        },
+        "enrolled_students": 175,
+        "spots_available": 192,
+        "units": 4,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-330",
+            "INDU-210"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "AERO-311",
+        "course_name": "Flight Mechanics",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 10,
+            "B": 7,
+            "C": 42,
+            "D": 1,
+            "F": 17
+        },
+        "enrolled_students": 77,
+        "spots_available": 80,
+        "units": 1,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-269",
+            "AERO-452",
+            "AERO-368"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "INDU-304",
+        "course_name": "Quality Control",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 47,
+            "B": 24,
+            "C": 16,
+            "D": 9,
+            "F": 45
+        },
+        "enrolled_students": 141,
+        "spots_available": 157,
+        "units": 4,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-413",
+            "INDU-442"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CHEM-154",
+        "course_name": "Transport Phenomena",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 30,
+            "B": 17,
+            "C": 46,
+            "D": 38,
+            "F": 20
+        },
+        "enrolled_students": 151,
+        "spots_available": 167,
+        "units": 4,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-423",
+            "CHEM-497"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "BIOM-325",
+        "course_name": "Biomedical Signal Processing",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 28,
+            "B": 18,
+            "C": 20,
+            "D": 30,
+            "F": 4
+        },
+        "enrolled_students": 100,
+        "spots_available": 118,
+        "units": 3,
+        "department": "Biomedical Engineering",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "ELEC-121",
+        "course_name": "Circuit Analysis",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 20,
+            "B": 11,
+            "C": 38,
+            "D": 15,
+            "F": 38
+        },
+        "enrolled_students": 122,
+        "spots_available": 127,
+        "units": 3,
+        "department": "Electrical Engineering",
+        "prerequisites": [
+            "ELEC-296",
+            "ELEC-251",
+            "ELEC-157"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "MECH-146",
+        "course_name": "Fluid Mechanics",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 28,
+            "B": 24,
+            "C": 20,
+            "D": 10,
+            "F": 37
+        },
+        "enrolled_students": 119,
+        "spots_available": 128,
+        "units": 3,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-342",
+            "MECH-473"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "COMP-515",
+        "course_name": "Artificial Intelligence",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 0,
+            "B": 17,
+            "C": 49,
+            "D": 44,
+            "F": 31
+        },
+        "enrolled_students": 141,
+        "spots_available": 149,
+        "units": 3,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-176"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "ELEC-203",
+        "course_name": "Digital Systems",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 12,
+            "B": 28,
+            "C": 40,
+            "D": 27,
+            "F": 22
+        },
+        "enrolled_students": 129,
+        "spots_available": 129,
+        "units": 2,
+        "department": "Electrical Engineering",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "MECH-465",
+        "course_name": "Heat Transfer",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 7,
+            "B": 45,
+            "C": 45,
+            "D": 15,
+            "F": 15
+        },
+        "enrolled_students": 127,
+        "spots_available": 135,
+        "units": 3,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-390"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "COMP-484",
+        "course_name": "Artificial Intelligence",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 0,
+            "B": 46,
+            "C": 11,
+            "D": 10,
+            "F": 40
+        },
+        "enrolled_students": 107,
+        "spots_available": 114,
+        "units": 2,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-451",
+            "COMP-464"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "INDU-308",
+        "course_name": "Systems Simulation",
+        "professor_name": "John Smith",
+        "grades": {
+            "A": 29,
+            "B": 38,
+            "C": 26,
+            "D": 19,
+            "F": 9
+        },
+        "enrolled_students": 121,
+        "spots_available": 122,
+        "units": 3,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-106",
+            "INDU-216"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "INDU-448",
+        "course_name": "Operations Research",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 31,
+            "B": 20,
+            "C": 23,
+            "D": 14,
+            "F": 15
+        },
+        "enrolled_students": 103,
+        "spots_available": 116,
+        "units": 2,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [
+            "INDU-183"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "MECH-294",
+        "course_name": "Dynamics",
+        "professor_name": "Michael Brown",
+        "grades": {
+            "A": 21,
+            "B": 44,
+            "C": 4,
+            "D": 40,
+            "F": 21
+        },
+        "enrolled_students": 130,
+        "spots_available": 150,
+        "units": 3,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-498"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "MECH-287",
+        "course_name": "Thermodynamics",
+        "professor_name": "Sarah Martinez",
+        "grades": {
+            "A": 16,
+            "B": 22,
+            "C": 41,
+            "D": 22,
+            "F": 8
+        },
+        "enrolled_students": 109,
+        "spots_available": 113,
+        "units": 3,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-105"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "INDU-121",
+        "course_name": "Human Factors Engineering",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 25,
+            "B": 50,
+            "C": 40,
+            "D": 25,
+            "F": 3
+        },
+        "enrolled_students": 143,
+        "spots_available": 159,
+        "units": 2,
+        "department": "Industrial Systems Engineering",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "CIVI-261",
+        "course_name": "Materials Engineering",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 24,
+            "B": 32,
+            "C": 4,
+            "D": 3,
+            "F": 17
+        },
+        "enrolled_students": 80,
+        "spots_available": 93,
+        "units": 2,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-394"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "CIVI-483",
+        "course_name": "Hydraulics",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 10,
+            "B": 31,
+            "C": 16,
+            "D": 5,
+            "F": 24
+        },
+        "enrolled_students": 86,
+        "spots_available": 87,
+        "units": 3,
+        "department": "Civil Engineering",
+        "prerequisites": [],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "COMP-425",
+        "course_name": "Artificial Intelligence",
+        "professor_name": "Jane Doe",
+        "grades": {
+            "A": 16,
+            "B": 43,
+            "C": 11,
+            "D": 31,
+            "F": 38
+        },
+        "enrolled_students": 139,
+        "spots_available": 157,
+        "units": 2,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-265"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "BIOM-343",
+        "course_name": "Tissue Engineering",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 3,
+            "B": 27,
+            "C": 50,
+            "D": 11,
+            "F": 48
+        },
+        "enrolled_students": 139,
+        "spots_available": 143,
+        "units": 3,
+        "department": "Biomedical Engineering",
+        "prerequisites": [],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "MECH-426",
+        "course_name": "Statics",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 24,
+            "B": 40,
+            "C": 45,
+            "D": 5,
+            "F": 37
+        },
+        "enrolled_students": 151,
+        "spots_available": 156,
+        "units": 1,
+        "department": "Mechanical Engineering",
+        "prerequisites": [
+            "MECH-324"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "ELEC-530",
+        "course_name": "Power Systems",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 16,
+            "B": 11,
+            "C": 18,
+            "D": 50,
+            "F": 45
+        },
+        "enrolled_students": 140,
+        "spots_available": 153,
+        "units": 4,
+        "department": "Electrical Engineering",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "ELEC-358",
+        "course_name": "Electromagnetics",
+        "professor_name": "William Jones",
+        "grades": {
+            "A": 49,
+            "B": 24,
+            "C": 7,
+            "D": 48,
+            "F": 8
+        },
+        "enrolled_students": 136,
+        "spots_available": 150,
+        "units": 2,
+        "department": "Electrical Engineering",
+        "prerequisites": [],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "BIOM-316",
+        "course_name": "Bioinstrumentation",
+        "professor_name": "David Miller",
+        "grades": {
+            "A": 40,
+            "B": 20,
+            "C": 17,
+            "D": 34,
+            "F": 21
+        },
+        "enrolled_students": 132,
+        "spots_available": 132,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-381",
+            "BIOM-358"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "COMP-534",
+        "course_name": "Machine Learning",
+        "professor_name": "James Johnson",
+        "grades": {
+            "A": 38,
+            "B": 13,
+            "C": 6,
+            "D": 16,
+            "F": 6
+        },
+        "enrolled_students": 79,
+        "spots_available": 91,
+        "units": 4,
+        "department": "Computer Science",
+        "prerequisites": [
+            "COMP-489"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "AERO-536",
+        "course_name": "Propulsion",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 11,
+            "B": 24,
+            "C": 13,
+            "D": 1,
+            "F": 22
+        },
+        "enrolled_students": 71,
+        "spots_available": 79,
+        "units": 4,
+        "department": "Aerospace Engineering",
+        "prerequisites": [
+            "AERO-393"
+        ],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "BIOM-220",
+        "course_name": "Medical Imaging",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 29,
+            "B": 4,
+            "C": 38,
+            "D": 1,
+            "F": 25
+        },
+        "enrolled_students": 97,
+        "spots_available": 109,
+        "units": 1,
+        "department": "Biomedical Engineering",
+        "prerequisites": [
+            "BIOM-253",
+            "BIOM-252"
+        ],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "CHEM-213",
+        "course_name": "Transport Phenomena",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 38,
+            "B": 12,
+            "C": 35,
+            "D": 9,
+            "F": 21
+        },
+        "enrolled_students": 115,
+        "spots_available": 120,
+        "units": 4,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-491"
+        ],
+        "course_level": "Lower Division"
+    },
+    {
+        "course_id": "CIVI-289",
+        "course_name": "Transportation Engineering",
+        "professor_name": "Emily Davis",
+        "grades": {
+            "A": 24,
+            "B": 2,
+            "C": 11,
+            "D": 18,
+            "F": 42
+        },
+        "enrolled_students": 97,
+        "spots_available": 113,
+        "units": 3,
+        "department": "Civil Engineering",
+        "prerequisites": [
+            "CIVI-239",
+            "CIVI-336"
+        ],
+        "course_level": "Upper Division"
+    },
+    {
+        "course_id": "CHEM-516",
+        "course_name": "Transport Phenomena",
+        "professor_name": "Elizabeth Wilson",
+        "grades": {
+            "A": 21,
+            "B": 34,
+            "C": 11,
+            "D": 13,
+            "F": 9
+        },
+        "enrolled_students": 88,
+        "spots_available": 96,
+        "units": 3,
+        "department": "Chemical Engineering",
+        "prerequisites": [
+            "CHEM-430",
+            "CHEM-216",
+            "CHEM-127"
+        ],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "AERO-117",
+        "course_name": "Aerodynamics",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 17,
+            "B": 33,
+            "C": 46,
+            "D": 16,
+            "F": 8
+        },
+        "enrolled_students": 120,
+        "spots_available": 127,
+        "units": 2,
+        "department": "Aerospace Engineering",
+        "prerequisites": [],
+        "course_level": "Graduate"
+    },
+    {
+        "course_id": "BIOM-534",
+        "course_name": "Biomedical Signal Processing",
+        "professor_name": "Mary Garcia",
+        "grades": {
+            "A": 24,
+            "B": 32,
+            "C": 27,
+            "D": 45,
+            "F": 15
+        },
+        "enrolled_students": 143,
+        "spots_available": 143,
+        "units": 4,
+        "department": "Biomedical Engineering",
+        "prerequisites": [],
+        "course_level": "Freshman Seminar"
+    },
+    {
+        "course_id": "ACCT-201",
+        "course_name": "Intermediate Finacial Accounting",
+        "professor_name": "Winston Yuhm",
+        "grades": {
+            "A": 24,
+            "B": 32,
+            "C": 27,
+            "D": 45,
+            "F": 15
+        },
+        "enrolled_students": 143,
+        "spots_available": 143,
+        "units": 4,
+        "department": "Accounting",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    },
+    {
+        "course_id": "AMST-105",
+        "course_name": "White Asian-American Experiences",
+        "professor_name": "Nick Bednarz",
+        "grades": {
+            "A": 45,
+            "B": 26,
+            "C": 20,
+            "D": 15,
+            "F": 3
+        },
+        "enrolled_students": 109,
+        "spots_available": 109,
+        "units": 4,
+        "department": "American Studies",
+        "prerequisites": [],
+        "course_level": "Undergraduate"
+    }
+
+]
